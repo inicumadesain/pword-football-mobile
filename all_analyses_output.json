@@ -1,0 +1,3193 @@
+[
+  {
+    "home": "Bodø/Glimt",
+    "away": "LASK",
+    "matchId": 6106317,
+    "tournament": "Champions League",
+    "time": "00.45",
+    "homeInfo": {
+      "type": "team",
+      "id": "8402",
+      "score": 300055,
+      "name": "Bodø/Glimt",
+      "leagueId": 59,
+      "leagueName": "Eliteserien"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "9977",
+      "score": 300013,
+      "name": "LASK",
+      "leagueId": 38,
+      "leagueName": "Bundesliga"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8402.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9977.png",
+    "homeMetrics": {
+      "name": "Bodø/Glimt",
+      "league_id": 59,
+      "league_name": "Eliteserien",
+      "tier": 0.9,
+      "rank": 1,
+      "gd_per_game": 1.56,
+      "rest_days": 4.0,
+      "season_xg_pg": 2.81,
+      "season_xga_pg": 1.01,
+      "all": {
+        "n": 8,
+        "w": 5,
+        "d": 1,
+        "l": 2,
+        "gf": 2.07,
+        "ga": 1.14,
+        "cs": 0.5,
+        "o25": 0.38,
+        "o15_team": 0.62,
+        "btts": 0.38,
+        "form_str": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W",
+          "D",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 1.44,
+        "ga": 0.91,
+        "cs": 0.33,
+        "o25": 0.5,
+        "o15_team": 0.5,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 3.06,
+        "ga": 1.64,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.83,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 4,
+      "win_streak": 2,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Molde 2-4 Bodø/Glimt (Eliteserien)",
+        "Tromsø 0-2 Bodø/Glimt (Eliteserien)",
+        "Bodø/Glimt 0-0 Lille (Champions League)",
+        "Bodø/Glimt 3-2 Viking (Eliteserien)",
+        "Bodø/Glimt 0-1 Vålerenga (Eliteserien)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "LASK",
+      "league_id": 38,
+      "league_name": "Bundesliga",
+      "tier": 0.9,
+      "rank": 3,
+      "gd_per_game": 1.23,
+      "rest_days": 3.1,
+      "season_xg_pg": 2.43,
+      "season_xga_pg": 1.12,
+      "all": {
+        "n": 8,
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "gf": 3.09,
+        "ga": 1.53,
+        "cs": 0.25,
+        "o25": 1.0,
+        "o15_team": 0.88,
+        "btts": 0.75,
+        "form_str": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 2.83,
+        "ga": 1.98,
+        "cs": 0.17,
+        "o25": 1.0,
+        "o15_team": 0.83,
+        "btts": 0.83,
+        "form_str": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 2.88,
+        "ga": 1.7,
+        "cs": 0.17,
+        "o25": 0.83,
+        "o15_team": 0.67,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "L",
+          "D",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 5,
+      "win_streak": 5,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "LASK 2-1 Hartberg (Bundesliga)",
+        "Ried 2-4 LASK (Bundesliga)",
+        "LASK 4-0 Slovan Bratislava (Champions League)",
+        "LASK 2-1 WSG Tirol (Bundesliga)",
+        "LASK 5-4 Ried (Cup)"
+      ]
+    },
+    "insights": [
+      "Haven't lost in 5 matches"
+    ],
+    "oddspoll_facts": [
+      "LASK have won their last 5 matches.",
+      "LASK have scored in their last 5 away matches.",
+      "LASK have scored 10 goals in their last 3 matches.",
+      "LASK haven't drawn in their last 10 matches."
+    ],
+    "news": [],
+    "news_links": [],
+    "h2h": null,
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:26.024079+00:00",
+      "kickoff_utc": "2026-11-24T17:45:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": false,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "DC_X2",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": 0.25,
+        "side": "away",
+        "win_prob": 33.5,
+        "half_win_prob": 23.3,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 43.3,
+        "strict_win_prob": 56.7,
+        "non_loss_prob": 56.7,
+        "cover_prob": 50.9
+      },
+      "rekomendasi_utama": "Double Chance X2 (LASK Curi Poin / Seri)",
+      "handicap_pick": "LASK +0.25 (Win: 33.5% | Half-Win: 23.3% | Loss: 43.3%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 68.9%)",
+      "prediksi_skor": "1 - 1",
+      "skor_alternatif": [
+        "1 - 1",
+        "2 - 1",
+        "1 - 2"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (69.5%)",
+      "confidence": 56.7,
+      "narasi": "Ini bakal jadi duel sengit yang bikin deg-degan! Peluang Bodø/Glimt (43%) vs LASK (33%) sama-sama ketat dengan risiko imbang 23%. Performa Bodø/Glimt terbilang stabil di angka 5W-1D-2L (form: LWDWW), dengan rata-rata 1.44 gol dan kebobolan 0.91 gol saat main di markas sendiri. Sementara LASK juga dateng bawa modal sangar: 5 win streak berturut-turut dengan rata-rata 2.88 gol tiap away! Buat urusan gol, proyeksi xG ada di angka 1.9 - 1.66 (peluang Over 2.5 tembus 69%), fix cocok buat pecinta laga banjir gol!",
+      "model_probs": {
+        "xg_home": 1.9,
+        "xg_away": 1.66,
+        "prob_home": 43.3,
+        "prob_draw": 23.3,
+        "prob_away": 33.4,
+        "prob_over15": 87.6,
+        "prob_over25": 68.9,
+        "prob_under25": 31.1,
+        "prob_over35": 47.4,
+        "prob_btts": 69.5,
+        "prob_home_over15": 56.6,
+        "prob_away_over15": 49.3,
+        "prob_home_hc15": 24.0,
+        "prob_away_hc15": 16.7,
+        "top_scores": [
+          "1 - 1",
+          "2 - 1",
+          "1 - 2"
+        ],
+        "fair_odds": {
+          "home": 2.31,
+          "draw": 4.3,
+          "away": 2.99,
+          "over25": 1.45,
+          "primary": 1.76
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=87.6%, O2.5=68.9%, U2.5=31.1%, O3.5=47.4%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line away +0.25 | Score margin=+0 | Cover=50.9%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=DC_X2, TopScore=1 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=68.9% | TopScore=1 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=1.9-1.66 vs 1X2=43.3/33.4"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 56.7% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:26.024079+00:00"
+          }
+        ],
+        "warnings": [
+          "Top skor tunggal (1 - 1) <= 2 gol, namun agregat distribusi xG mendukung Over 2.5 (68.9%)."
+        ],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [
+          "Håkon Evjen",
+          "August Mikkelsen"
+        ],
+        "away": [
+          "Andrés Andrade",
+          "George Bello",
+          "Ramiz Harakaté"
+        ]
+      }
+    }
+  },
+  {
+    "home": "Galatasaray",
+    "away": "Aston Villa",
+    "matchId": "6106339",
+    "tournament": "Champions League",
+    "time": "00.45",
+    "homeInfo": {
+      "type": "team",
+      "id": "8637",
+      "score": 300282,
+      "name": "Galatasaray",
+      "leagueId": 71,
+      "leagueName": "Süper Lig"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "10252",
+      "score": 300406,
+      "name": "Aston Villa",
+      "leagueId": 47,
+      "leagueName": "Premier League"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8637.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+    "homeMetrics": {
+      "name": "Galatasaray",
+      "league_id": 71,
+      "league_name": "Süper Lig",
+      "tier": 0.97,
+      "rank": 1,
+      "gd_per_game": 1.08,
+      "rest_days": 3.2,
+      "season_xg_pg": 2.25,
+      "season_xga_pg": 1.07,
+      "all": {
+        "n": 8,
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "gf": 2.65,
+        "ga": 1.28,
+        "cs": 0.38,
+        "o25": 0.75,
+        "o15_team": 0.75,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 2.4,
+        "ga": 1.61,
+        "cs": 0.17,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.83,
+        "form_str": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 2.43,
+        "ga": 1.57,
+        "cs": 0.33,
+        "o25": 0.83,
+        "o15_team": 0.5,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 7,
+      "win_streak": 7,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Galatasaray 2-1 Samsunspor (Süper Lig)",
+        "Galatasaray 4-3 Amed Sportif (Süper Lig)",
+        "Galatasaray 2-0 VfB Stuttgart (Champions League)",
+        "Konyaspor 0-4 Galatasaray (Süper Lig)",
+        "Galatasaray 2-1 Fenerbahçe (Süper Lig)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "Aston Villa",
+      "league_id": 47,
+      "league_name": "Premier League",
+      "tier": 1.15,
+      "rank": 12,
+      "gd_per_game": -0.27,
+      "rest_days": 3.1,
+      "season_xg_pg": 1.35,
+      "season_xga_pg": 1.71,
+      "all": {
+        "n": 8,
+        "w": 3,
+        "d": 3,
+        "l": 2,
+        "gf": 1.3,
+        "ga": 1.78,
+        "cs": 0.25,
+        "o25": 0.62,
+        "o15_team": 0.38,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D",
+          "L",
+          "D",
+          "D"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 3,
+        "d": 3,
+        "l": 0,
+        "gf": 1.92,
+        "ga": 0.73,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.67,
+        "form_str": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 1.81,
+        "ga": 2.47,
+        "cs": 0.17,
+        "o25": 0.83,
+        "o15_team": 0.5,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L",
+          "D"
+        ]
+      },
+      "unbeaten_streak": 2,
+      "win_streak": 0,
+      "winless_streak": 5,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Aston Villa 0-0 Sunderland (Premier League)",
+        "Man United 4-4 Aston Villa (Premier League)",
+        "Barcelona 3-0 Aston Villa (Champions League)",
+        "Aston Villa 1-1 Fulham (Premier League)",
+        "Bournemouth 3-0 Aston Villa (EFL Cup)"
+      ]
+    },
+    "insights": [
+      "Haven't lost in 7 matches",
+      "Haven't won a match in 5 attempts"
+    ],
+    "oddspoll_facts": [
+      "Galatasaray have won their last 7 matches.",
+      "Galatasaray have scored in their last 7 home matches.",
+      "Galatasaray have scored 8 goals in their last 3 matches.",
+      "Aston Villa haven't won a match in 5 attempts."
+    ],
+    "news": [
+      "Maatsen targets more 'good memories' in Istanbul with Villa"
+    ],
+    "news_links": [],
+    "h2h": null,
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:26.025493+00:00",
+      "kickoff_utc": "2026-11-24T17:45:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": false,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "AH_HOME_-0.75",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -0.75,
+        "side": "home",
+        "win_prob": 44.7,
+        "half_win_prob": 20.6,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 34.6,
+        "strict_win_prob": 65.4,
+        "non_loss_prob": 65.4,
+        "cover_prob": 60.2
+      },
+      "rekomendasi_utama": "Galatasaray Menang (Handicap -0.75)",
+      "handicap_pick": "Galatasaray -0.75 (Win/Half-Win: 65.4% | Push: 0.0% | Loss: 34.6%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 74.7%)",
+      "prediksi_skor": "2 - 1",
+      "skor_alternatif": [
+        "2 - 1",
+        "3 - 1",
+        "1 - 1"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (67.6%)",
+      "confidence": 60.2,
+      "narasi": "Jujurly, Galatasaray lagi mode gacor parah dan difavoritkan banget buat ngamanin 3 poin di kandang sendiri (win probability 65%). Galatasaray lagi on-fire dengan 7 kemenangan beruntun (form: WWWWW) plus produktivitas kandang rata-rata 2.4 gol per laga. Sebaliknya, Aston Villa lagi kena mental / paceklik kemenangan dalam 5 laga terakhir (form: LDLDD) dan lini belakangnya rawan kebobolan 2.47 gol per laga tandang. Buat urusan gol, proyeksi xG ada di angka 2.65 - 1.29 (peluang Over 2.5 tembus 75%), fix cocok buat pecinta laga banjir gol! Info update skuad & berita terbaru: \"Maatsen targets more 'good memories' in Istanbul with Villa\".",
+      "model_probs": {
+        "xg_home": 2.65,
+        "xg_away": 1.29,
+        "prob_home": 65.3,
+        "prob_draw": 18.3,
+        "prob_away": 16.4,
+        "prob_over15": 90.6,
+        "prob_over25": 74.7,
+        "prob_under25": 25.3,
+        "prob_over35": 54.4,
+        "prob_btts": 67.6,
+        "prob_home_over15": 73.6,
+        "prob_away_over15": 36.8,
+        "prob_home_hc15": 44.7,
+        "prob_away_hc15": 6.6,
+        "top_scores": [
+          "2 - 1",
+          "3 - 1",
+          "1 - 1"
+        ],
+        "fair_odds": {
+          "home": 1.53,
+          "draw": 5.48,
+          "away": 6.1,
+          "over25": 1.34,
+          "primary": 1.66
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=90.6%, O2.5=74.7%, U2.5=25.3%, O3.5=54.4%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home -0.75 | Score margin=+1 | Cover=60.2%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=AH_HOME_-0.75, TopScore=2 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=74.7% | TopScore=2 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=2.65-1.29 vs 1X2=65.3/16.4"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 60.2% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:26.025493+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [],
+        "away": []
+      }
+    }
+  },
+  {
+    "home": "Arsenal",
+    "away": "Borussia Dortmund",
+    "matchId": "6106259",
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "9825",
+      "score": 300990,
+      "name": "Arsenal",
+      "leagueId": 47,
+      "leagueName": "Premier League"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "9789",
+      "score": 300803,
+      "name": "Borussia Dortmund",
+      "leagueId": 54,
+      "leagueName": "Bundesliga"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+    "homeMetrics": {
+      "name": "Arsenal",
+      "league_id": 47,
+      "league_name": "Premier League",
+      "tier": 1.15,
+      "rank": 1,
+      "gd_per_game": 0.91,
+      "rest_days": 3.1,
+      "season_xg_pg": 1.6,
+      "season_xga_pg": 0.85,
+      "all": {
+        "n": 8,
+        "w": 5,
+        "d": 2,
+        "l": 1,
+        "gf": 1.84,
+        "ga": 1.36,
+        "cs": 0.5,
+        "o25": 0.5,
+        "o15_team": 0.62,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "D"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 6,
+        "d": 0,
+        "l": 0,
+        "gf": 2.03,
+        "ga": 0.27,
+        "cs": 0.67,
+        "o25": 0.67,
+        "o15_team": 0.83,
+        "btts": 0.33,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 2.02,
+        "ga": 1.82,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.67,
+        "form_str": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ]
+      },
+      "unbeaten_streak": 4,
+      "win_streak": 0,
+      "winless_streak": 1,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Newcastle 2-2 Arsenal (Premier League)",
+        "Arsenal 1-0 Hull (Premier League)",
+        "Slavia Prague 1-2 Arsenal (Champions League)",
+        "Liverpool 0-1 Arsenal (Premier League)",
+        "Fleetwood 6-4 Arsenal (EFL Cup)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "Borussia Dortmund",
+      "league_id": 54,
+      "league_name": "Bundesliga",
+      "tier": 1.11,
+      "rank": 1,
+      "gd_per_game": 1.0,
+      "rest_days": 3.2,
+      "season_xg_pg": 1.55,
+      "season_xga_pg": 1.34,
+      "all": {
+        "n": 8,
+        "w": 6,
+        "d": 2,
+        "l": 0,
+        "gf": 1.68,
+        "ga": 0.87,
+        "cs": 0.38,
+        "o25": 0.62,
+        "o15_team": 0.62,
+        "btts": 0.62,
+        "form_str": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "D",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 1,
+        "l": 0,
+        "gf": 2.13,
+        "ga": 1.05,
+        "cs": 0.33,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.67,
+        "form_str": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 1.12,
+        "ga": 0.71,
+        "cs": 0.5,
+        "o25": 0.33,
+        "o15_team": 0.33,
+        "btts": 0.33,
+        "form_str": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "D",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 8,
+      "win_streak": 3,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "M'gladbach 0-1 Dortmund (Bundesliga)",
+        "Dortmund 2-1 Elversberg (Bundesliga)",
+        "Dortmund 2-1 Real Betis (Champions League)",
+        "Bayern München 2-2 Dortmund (Bundesliga)",
+        "Dortmund 3-2 Werder Bremen (DFB Pokal)"
+      ]
+    },
+    "insights": [
+      "Arsenal have won the previous 2 matches against Borussia Dortmund.",
+      "Haven't lost in 8 matches"
+    ],
+    "oddspoll_facts": [
+      "Arsenal haven't lost in their last 4 matches, and Borussia Dortmund in their last 8.",
+      "Arsenal have scored in their last 10 matches and Borussia Dortmund have scored in their last 7 matches.",
+      "Arsenal have scored 5 goals in their last 3 matches, while Borussia Dortmund have scored 5.",
+      "Arsenal have 3W, 1D, 1L in five matches while Borussia Dortmund have 4W, 1D, 0L."
+    ],
+    "news": [
+      "Arsenal pose major Champions League test for Dortmund, says Kovac"
+    ],
+    "news_links": [],
+    "h2h": [
+      3,
+      1,
+      3
+    ],
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:26.025932+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": true,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "DC_1X",
+      "goal_market": "OVER_1.5",
+      "handicap_detail": {
+        "line": 0.25,
+        "side": "home",
+        "win_prob": 50.0,
+        "half_win_prob": 26.7,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 23.4,
+        "strict_win_prob": 76.6,
+        "non_loss_prob": 76.6,
+        "cover_prob": 70.0
+      },
+      "rekomendasi_utama": "Double Chance 1X (Arsenal Menang / Seri)",
+      "handicap_pick": "Arsenal +0.25 (Win: 50.0% | Half-Win: 26.7% | Loss: 23.4%)",
+      "analisis_gol": "Over 1.5 Total Gol Aman (Probabilitas: 74.5%)",
+      "prediksi_skor": "1 - 1",
+      "skor_alternatif": [
+        "1 - 1",
+        "1 - 0",
+        "2 - 1"
+      ],
+      "btts": "Cenderung Tidak BTTS (No: 48.1%)",
+      "confidence": 76.7,
+      "narasi": "Ini bakal jadi duel sengit yang bikin deg-degan! Peluang Arsenal (50%) vs Borussia Dortmund (23%) sama-sama ketat dengan risiko imbang 27%. Performa Arsenal terbilang stabil di angka 5W-2D-1L (form: LWWWD), dengan rata-rata 2.03 gol dan kebobolan 0.27 gol saat main di markas sendiri. Untuk tim tamu, Borussia Dortmund nyatetin 6W-2D-0L (form: WDWWW) dengan rata-rata cetak 1.12 gol dan kebobolan 0.71 gol pas tandang. Rekam jejak H2H mencatat Arsenal menang 3x, imbang 1x, dan Borussia Dortmund menang 3x. Proyeksi xG menunjukkan laga bakal rapet (1.6 - 1.02), peluang tembus Over 2.5 cuma 49% — lebih realistis main di skor tipis atau Under 2.5! Info update skuad & berita terbaru: \"Arsenal pose major Champions League test for Dortmund, says Kovac\".",
+      "model_probs": {
+        "xg_home": 1.6,
+        "xg_away": 1.02,
+        "prob_home": 50.0,
+        "prob_draw": 26.7,
+        "prob_away": 23.3,
+        "prob_over15": 74.5,
+        "prob_over25": 48.7,
+        "prob_under25": 51.3,
+        "prob_over35": 26.8,
+        "prob_btts": 51.9,
+        "prob_home_over15": 47.5,
+        "prob_away_over15": 27.2,
+        "prob_home_hc15": 26.7,
+        "prob_away_hc15": 8.8,
+        "top_scores": [
+          "1 - 1",
+          "1 - 0",
+          "2 - 1"
+        ],
+        "fair_odds": {
+          "home": 2.0,
+          "draw": 3.75,
+          "away": 4.28,
+          "over25": 2.05,
+          "primary": 1.3
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=74.5%, O2.5=48.7%, U2.5=51.3%, O3.5=26.8%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home +0.25 | Score margin=+0 | Cover=70.0%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=DC_1X, TopScore=1 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_1.5 | O2.5=48.7% | TopScore=1 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=1.6-1.02 vs 1X2=50.0/23.3"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 76.7% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:26.025932+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [],
+        "away": []
+      }
+    }
+  },
+  {
+    "home": "Como",
+    "away": "AEK Athens",
+    "matchId": 6106412,
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "10171",
+      "score": 300070,
+      "name": "Como",
+      "leagueId": 55,
+      "leagueName": "Serie A"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "8563",
+      "score": 300034,
+      "name": "AEK Athens",
+      "leagueId": 135,
+      "leagueName": "Super League 1"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8563.png",
+    "homeMetrics": {
+      "name": "Como",
+      "league_id": 55,
+      "league_name": "Serie A",
+      "tier": 1.1,
+      "rank": 5,
+      "gd_per_game": 0.83,
+      "rest_days": 3.2,
+      "season_xg_pg": 1.61,
+      "season_xga_pg": 1.25,
+      "all": {
+        "n": 8,
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "gf": 2.88,
+        "ga": 0.75,
+        "cs": 0.38,
+        "o25": 0.5,
+        "o15_team": 0.75,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 1,
+        "l": 0,
+        "gf": 1.84,
+        "ga": 0.25,
+        "cs": 0.67,
+        "o25": 0.33,
+        "o15_team": 0.67,
+        "btts": 0.33,
+        "form_str": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 3.08,
+        "ga": 1.59,
+        "cs": 0.0,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ]
+      },
+      "unbeaten_streak": 1,
+      "win_streak": 1,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Como 2-0 Cagliari (Serie A)",
+        "Inter 2-0 Como (Serie A)",
+        "Lens 1-9 Como (Champions League)",
+        "Como 1-0 Venezia (Serie A)",
+        "Torino 1-3 Como (Serie A)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "AEK Athens",
+      "league_id": 135,
+      "league_name": "Super League 1",
+      "tier": 0.89,
+      "rank": 3,
+      "gd_per_game": 1.8,
+      "rest_days": 3.1,
+      "season_xg_pg": 2.05,
+      "season_xga_pg": 0.71,
+      "all": {
+        "n": 8,
+        "w": 3,
+        "d": 0,
+        "l": 5,
+        "gf": 1.56,
+        "ga": 1.75,
+        "cs": 0.25,
+        "o25": 0.75,
+        "o15_team": 0.38,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 3.29,
+        "ga": 1.0,
+        "cs": 0.5,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 2,
+        "d": 0,
+        "l": 4,
+        "gf": 0.89,
+        "ga": 2.13,
+        "cs": 0.17,
+        "o25": 0.67,
+        "o15_team": 0.17,
+        "btts": 0.67,
+        "form_str": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 2,
+      "win_streak": 2,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Kalamata 0-1 AEK Athens (Super League)",
+        "AEK Athens 2-1 Levadiakos (Super League)",
+        "AEK Athens 2-3 Real Madrid (Champions League)",
+        "Panathinaikos 2-0 AEK Athens (Super League)",
+        "PAOK Thessaloniki 3-1 AEK Athens (Cup Group Stage)"
+      ]
+    },
+    "insights": [],
+    "oddspoll_facts": [
+      "Como have 4W, 0D, 1L in five matches while AEK Athens have 2W, 0D, 3L.",
+      "Como have scored in their last 4 home matches.",
+      "Como have scored 11 goals in their last 3 matches.",
+      "Como haven't drawn in their last 9 matches and AEK Athens in their last 11."
+    ],
+    "news": [
+      "Fabregas taking inspiration from Frosinone boss ahead of AEK clash"
+    ],
+    "news_links": [],
+    "h2h": null,
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:27.277854+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": false,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "AH_HOME_-1",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -1.0,
+        "side": "home",
+        "win_prob": 42.6,
+        "half_win_prob": 0.0,
+        "push_prob": 23.3,
+        "half_loss_prob": 0.0,
+        "loss_prob": 34.0,
+        "strict_win_prob": 42.6,
+        "non_loss_prob": 66.0,
+        "cover_prob": 54.3
+      },
+      "rekomendasi_utama": "Como Menang (Handicap -1)",
+      "handicap_pick": "Como -1 (Win/Half-Win: 42.6% | Push: 23.3% | Loss: 34.0%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 58.3%)",
+      "prediksi_skor": "2 - 0",
+      "skor_alternatif": [
+        "2 - 0",
+        "2 - 1",
+        "1 - 1"
+      ],
+      "btts": "Cenderung Tidak BTTS (No: 47.7%)",
+      "confidence": 54.3,
+      "narasi": "Jujurly, Como lagi mode gacor parah dan difavoritkan banget buat ngamanin 3 poin di kandang sendiri (win probability 66%). Performa Como terbilang stabil di angka 7W-0D-1L (form: WWWLW), dengan rata-rata 1.84 gol dan kebobolan 0.25 gol saat main di markas sendiri. Untuk tim tamu, AEK Athens nyatetin 3W-0D-5L (form: LLLWW) dengan rata-rata cetak 0.89 gol dan kebobolan 2.13 gol pas tandang. Proyeksi xG seimbang di 2.17 - 0.88 dengan skor paling potensial 2 - 0 (opsi lain: 2 - 1, 1 - 1). Info update skuad & berita terbaru: \"Fabregas taking inspiration from Frosinone boss ahead of AEK clash\".",
+      "model_probs": {
+        "xg_home": 2.17,
+        "xg_away": 0.88,
+        "prob_home": 66.0,
+        "prob_draw": 20.6,
+        "prob_away": 13.4,
+        "prob_over15": 81.2,
+        "prob_over25": 58.3,
+        "prob_under25": 41.7,
+        "prob_over35": 35.8,
+        "prob_btts": 52.3,
+        "prob_home_over15": 63.4,
+        "prob_away_over15": 21.9,
+        "prob_home_hc15": 42.6,
+        "prob_away_hc15": 4.4,
+        "top_scores": [
+          "2 - 0",
+          "2 - 1",
+          "1 - 1"
+        ],
+        "fair_odds": {
+          "home": 1.52,
+          "draw": 4.86,
+          "away": 7.43,
+          "over25": 1.71,
+          "primary": 1.84
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=81.2%, O2.5=58.3%, U2.5=41.7%, O3.5=35.8%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home -1.00 | Score margin=+2 | Cover=54.3%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=AH_HOME_-1, TopScore=2 - 0"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=58.3% | TopScore=2 - 0"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=2.17-0.88 vs 1X2=66.0/13.4"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 54.3% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:27.277854+00:00"
+          }
+        ],
+        "warnings": [
+          "Top skor tunggal (2 - 0) <= 2 gol, namun agregat distribusi xG mendukung Over 2.5 (58.3%)."
+        ],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [
+          "Riccardo Cassano",
+          "Moise Kean"
+        ],
+        "away": []
+      }
+    }
+  },
+  {
+    "home": "Feyenoord",
+    "away": "FC Porto",
+    "matchId": "6106307",
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "10235",
+      "score": 300162,
+      "name": "Feyenoord",
+      "leagueId": 57,
+      "leagueName": "Eredivisie"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "9773",
+      "score": 300386,
+      "name": "FC Porto",
+      "leagueId": 61,
+      "leagueName": "Liga Portugal"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/10235.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9773.png",
+    "homeMetrics": {
+      "name": "Feyenoord",
+      "league_id": 57,
+      "league_name": "Eredivisie",
+      "tier": 0.99,
+      "rank": 5,
+      "gd_per_game": 1.38,
+      "rest_days": 3.1,
+      "season_xg_pg": 2.49,
+      "season_xga_pg": 1.11,
+      "all": {
+        "n": 8,
+        "w": 2,
+        "d": 2,
+        "l": 4,
+        "gf": 1.68,
+        "ga": 2.66,
+        "cs": 0.0,
+        "o25": 0.62,
+        "o15_team": 0.5,
+        "btts": 0.75,
+        "form_str": [
+          "W",
+          "W",
+          "L",
+          "D",
+          "D",
+          "L",
+          "L",
+          "L"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 1.86,
+        "ga": 1.84,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "L",
+          "L"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 2.49,
+        "ga": 2.57,
+        "cs": 0.17,
+        "o25": 0.67,
+        "o15_team": 0.5,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "D",
+          "L"
+        ]
+      },
+      "unbeaten_streak": 0,
+      "win_streak": 0,
+      "winless_streak": 6,
+      "lose_streak": 3,
+      "recent_matches": [
+        "Feyenoord 2-3 Excelsior (Eredivisie)",
+        "SC Heerenveen 5-3 Feyenoord (Eredivisie)",
+        "Feyenoord 0-3 Inter (Champions League)",
+        "Feyenoord 1-1 Fortuna Sittard (Eredivisie)",
+        "PSV Eindhoven 1-1 Feyenoord (Eredivisie)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "FC Porto",
+      "league_id": 61,
+      "league_name": "Liga Portugal",
+      "tier": 1.0,
+      "rank": 1,
+      "gd_per_game": 2.0,
+      "rest_days": 4.0,
+      "season_xg_pg": 2.23,
+      "season_xga_pg": 0.82,
+      "all": {
+        "n": 8,
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "gf": 2.65,
+        "ga": 1.02,
+        "cs": 0.38,
+        "o25": 0.62,
+        "o15_team": 0.62,
+        "btts": 0.5,
+        "form_str": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 2.98,
+        "ga": 0.93,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 2.12,
+        "ga": 1.14,
+        "cs": 0.17,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.83,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 6,
+      "win_streak": 6,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "FC Porto 4-2 Paredes (Taca de Portugal)",
+        "Vitória de Guimarães 1-2 FC Porto (Liga Portugal)",
+        "FC Porto 4-1 Napoli (Champions League)",
+        "FC Porto 4-0 Estoril (Liga Portugal)",
+        "FC Porto 1-0 Académico Viseu (League Cup)"
+      ]
+    },
+    "insights": [
+      "Have lost their last 3 matches",
+      "Haven't won a match in 6 attempts",
+      "Haven't lost in 6 matches",
+      "Have won their last 6 matches"
+    ],
+    "oddspoll_facts": [
+      "FC Porto have won their last 6 matches.",
+      "FC Porto have scored in their last 6 away matches.",
+      "Feyenoord have scored 5 goals in their last 3 matches, while FC Porto have scored 7.",
+      "Feyenoord haven't won a match in 6 attempts."
+    ],
+    "news": [],
+    "news_links": [],
+    "h2h": [
+      1,
+      0,
+      1
+    ],
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:27.448967+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": true,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "AWAY_WIN",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -0.5,
+        "side": "away",
+        "win_prob": 55.8,
+        "half_win_prob": 0.0,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 44.2,
+        "strict_win_prob": 55.8,
+        "non_loss_prob": 55.8,
+        "cover_prob": 55.8
+      },
+      "rekomendasi_utama": "FC Porto Menang Tandang (Full Time 2 / AH -0.5)",
+      "handicap_pick": "FC Porto -0.5 (Win: 55.8% | Loss: 44.2%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 67.9%)",
+      "prediksi_skor": "1 - 2",
+      "skor_alternatif": [
+        "1 - 2",
+        "1 - 1",
+        "0 - 2"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (65.8%)",
+      "confidence": 55.8,
+      "narasi": "Plot twist nih bestie: walaupun main tandang, FC Porto justru lebih diunggulkan secara statistik (win prob 56% vs 22%). Di kubu tuan rumah, Feyenoord lagi agak ambyar nih karena udah 6 laga beruntun belum pernah menang (form: DDLLL), kebobolan rata-rata 1.84 gol di kandang. Sementara FC Porto juga dateng bawa modal sangar: 6 win streak berturut-turut dengan rata-rata 2.12 gol tiap away! Rekam jejak H2H mencatat Feyenoord menang 1x, imbang 0x, dan FC Porto menang 1x. Buat urusan gol, proyeksi xG ada di angka 1.33 - 2.18 (peluang Over 2.5 tembus 68%), fix cocok buat pecinta laga banjir gol!",
+      "model_probs": {
+        "xg_home": 1.33,
+        "xg_away": 2.18,
+        "prob_home": 22.4,
+        "prob_draw": 21.8,
+        "prob_away": 55.8,
+        "prob_over15": 87.0,
+        "prob_over25": 67.9,
+        "prob_under25": 32.1,
+        "prob_over35": 46.2,
+        "prob_btts": 65.8,
+        "prob_home_over15": 38.4,
+        "prob_away_over15": 63.8,
+        "prob_home_hc15": 9.6,
+        "prob_away_hc15": 34.5,
+        "top_scores": [
+          "1 - 2",
+          "1 - 1",
+          "0 - 2"
+        ],
+        "fair_odds": {
+          "home": 4.46,
+          "draw": 4.59,
+          "away": 1.79,
+          "over25": 1.47,
+          "primary": 1.79
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=87.0%, O2.5=67.9%, U2.5=32.1%, O3.5=46.2%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line away -0.50 | Score margin=-1 | Cover=55.8%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=AWAY_WIN, TopScore=1 - 2"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=67.9% | TopScore=1 - 2"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=1.33-2.18 vs 1X2=22.4/55.8"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 55.8% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:27.448967+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [
+          "Bart Nieuwkoop",
+          "Jeremiah St. Juste",
+          "Jordan Bos",
+          "Thomas Beelen",
+          "Jakub Moder"
+        ],
+        "away": [
+          "Gabriel Mec",
+          "Chris Smalling",
+          "Vasco Sousa"
+        ]
+      }
+    }
+  },
+  {
+    "home": "Manchester City",
+    "away": "Napoli",
+    "matchId": "6106256",
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "8456",
+      "score": 300994,
+      "name": "Manchester City",
+      "leagueId": 47,
+      "leagueName": "Premier League"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "9875",
+      "score": 300592,
+      "name": "Napoli",
+      "leagueId": 55,
+      "leagueName": "Serie A"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+    "homeMetrics": {
+      "name": "Manchester City",
+      "league_id": 47,
+      "league_name": "Premier League",
+      "tier": 1.15,
+      "rank": 3,
+      "gd_per_game": 0.73,
+      "rest_days": 3.3,
+      "season_xg_pg": 2.0,
+      "season_xga_pg": 1.22,
+      "all": {
+        "n": 8,
+        "w": 4,
+        "d": 1,
+        "l": 3,
+        "gf": 2.12,
+        "ga": 2.08,
+        "cs": 0.0,
+        "o25": 0.75,
+        "o15_team": 0.5,
+        "btts": 0.88,
+        "form_str": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L",
+          "W",
+          "L",
+          "D"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 2.59,
+        "ga": 2.12,
+        "cs": 0.0,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.83,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 1.81,
+        "ga": 1.51,
+        "cs": 0.5,
+        "o25": 0.67,
+        "o15_team": 0.5,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      "unbeaten_streak": 1,
+      "win_streak": 0,
+      "winless_streak": 2,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Man City 1-1 Fulham (Premier League)",
+        "Nottm Forest 3-1 Man City (Premier League)",
+        "RB Leipzig 2-3 Man City (Champions League)",
+        "Man City 0-1 Brighton (Premier League)",
+        "Man City 6-5 Brighton (EFL Cup)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "Napoli",
+      "league_id": 55,
+      "league_name": "Serie A",
+      "tier": 1.1,
+      "rank": 8,
+      "gd_per_game": 0.42,
+      "rest_days": 3.0,
+      "season_xg_pg": 1.79,
+      "season_xga_pg": 1.19,
+      "all": {
+        "n": 8,
+        "w": 3,
+        "d": 2,
+        "l": 3,
+        "gf": 1.52,
+        "ga": 1.68,
+        "cs": 0.12,
+        "o25": 0.5,
+        "o15_team": 0.38,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "L",
+          "L",
+          "D",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 4,
+        "d": 2,
+        "l": 0,
+        "gf": 2.03,
+        "ga": 1.17,
+        "cs": 0.5,
+        "o25": 0.5,
+        "o15_team": 0.5,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "gf": 1.17,
+        "ga": 2.2,
+        "cs": 0.0,
+        "o25": 0.5,
+        "o15_team": 0.17,
+        "btts": 0.67,
+        "form_str": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ]
+      },
+      "unbeaten_streak": 2,
+      "win_streak": 1,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Napoli 1-0 Torino (Serie A)",
+        "Napoli 1-1 Lazio (Serie A)",
+        "FC Porto 4-1 Napoli (Champions League)",
+        "Juventus 2-0 Napoli (Serie A)",
+        "Monza 1-4 Napoli (Serie A)"
+      ]
+    },
+    "insights": [
+      "Haven't kept a clean sheet in 9 matches",
+      "Manchester City have won the previous 3 matches against Napoli."
+    ],
+    "oddspoll_facts": [
+      "Manchester City have 2W, 1D, 2L in five matches while Napoli have 2W, 1D, 2L.",
+      "Manchester City have scored 5 goals in their last 3 matches, while Napoli have scored 3.",
+      "Manchester City have scored 5 goals in their last 3 matches, while Napoli have scored 3.",
+      "Manchester City have 2W, 1D, 2L in five matches while Napoli have 2W, 1D, 2L."
+    ],
+    "news": [
+      "Allegri: Napoli's Champions League campaign will not be defined by Man City clash"
+    ],
+    "news_links": [],
+    "h2h": [
+      3,
+      1,
+      1
+    ],
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:27.459338+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": true,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "HOME_WIN",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -0.5,
+        "side": "home",
+        "win_prob": 56.9,
+        "half_win_prob": 0.0,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 43.1,
+        "strict_win_prob": 56.9,
+        "non_loss_prob": 56.9,
+        "cover_prob": 56.9
+      },
+      "rekomendasi_utama": "Manchester City Menang (Full Time 1 / AH -0.5)",
+      "handicap_pick": "Manchester City -0.5 (Win: 56.9% | Loss: 43.1%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 72.6%)",
+      "prediksi_skor": "2 - 1",
+      "skor_alternatif": [
+        "2 - 1",
+        "1 - 1",
+        "3 - 1"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (69.4%)",
+      "confidence": 56.9,
+      "narasi": "Ini bakal jadi duel sengit yang bikin deg-degan! Peluang Manchester City (57%) vs Napoli (22%) sama-sama ketat dengan risiko imbang 21%. Performa Manchester City terbilang stabil di angka 4W-1D-3L (form: WLWLD), dengan rata-rata 2.59 gol dan kebobolan 2.12 gol saat main di markas sendiri. Untuk tim tamu, Napoli nyatetin 3W-2D-3L (form: WLLDW) dengan rata-rata cetak 1.17 gol dan kebobolan 2.2 gol pas tandang. Rekam jejak H2H mencatat Manchester City menang 3x, imbang 1x, dan Napoli menang 1x. Buat urusan gol, proyeksi xG ada di angka 2.35 - 1.44 (peluang Over 2.5 tembus 73%), fix cocok buat pecinta laga banjir gol! Info update skuad & berita terbaru: \"Allegri: Napoli's Champions League campaign will not be defined by Man City clash\".",
+      "model_probs": {
+        "xg_home": 2.35,
+        "xg_away": 1.44,
+        "prob_home": 56.9,
+        "prob_draw": 20.7,
+        "prob_away": 22.4,
+        "prob_over15": 89.6,
+        "prob_over25": 72.6,
+        "prob_under25": 27.4,
+        "prob_over35": 51.9,
+        "prob_btts": 69.4,
+        "prob_home_over15": 67.7,
+        "prob_away_over15": 42.1,
+        "prob_home_hc15": 36.2,
+        "prob_away_hc15": 9.9,
+        "top_scores": [
+          "2 - 1",
+          "1 - 1",
+          "3 - 1"
+        ],
+        "fair_odds": {
+          "home": 1.76,
+          "draw": 4.83,
+          "away": 4.47,
+          "over25": 1.38,
+          "primary": 1.76
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=89.6%, O2.5=72.6%, U2.5=27.4%, O3.5=51.9%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home -0.50 | Score margin=+1 | Cover=56.9%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=HOME_WIN, TopScore=2 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=72.6% | TopScore=2 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=2.35-1.44 vs 1X2=56.9/22.4"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 56.9% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:27.459338+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [],
+        "away": [
+          "Benoît Badiashile",
+          "Rafa Marín"
+        ]
+      }
+    }
+  },
+  {
+    "home": "RB Leipzig",
+    "away": "Lens",
+    "matchId": 6106325,
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "178475",
+      "score": 300299,
+      "name": "RB Leipzig",
+      "leagueId": 54,
+      "leagueName": "Bundesliga"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "8588",
+      "score": 300038,
+      "name": "Lens",
+      "leagueId": 53,
+      "leagueName": "Ligue 1"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8588.png",
+    "homeMetrics": {
+      "name": "RB Leipzig",
+      "league_id": 54,
+      "league_name": "Bundesliga",
+      "tier": 1.11,
+      "rank": 4,
+      "gd_per_game": 1.8,
+      "rest_days": 3.2,
+      "season_xg_pg": 2.84,
+      "season_xga_pg": 1.44,
+      "all": {
+        "n": 8,
+        "w": 5,
+        "d": 0,
+        "l": 3,
+        "gf": 3.55,
+        "ga": 2.13,
+        "cs": 0.25,
+        "o25": 0.88,
+        "o15_team": 0.88,
+        "btts": 0.75,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 3.7,
+        "ga": 2.19,
+        "cs": 0.5,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.5,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 2.28,
+        "ga": 1.94,
+        "cs": 0.17,
+        "o25": 0.67,
+        "o15_team": 0.5,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 1,
+      "win_streak": 1,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Union Berlin 1-5 RB Leipzig (Bundesliga)",
+        "RB Leipzig 4-5 Mladá Boleslav (Club Friendlies)",
+        "RB Leipzig 5-2 Augsburg (Bundesliga)",
+        "RB Leipzig 2-3 Man City (Champions League)",
+        "Schalke 04 0-2 RB Leipzig (Bundesliga)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "Lens",
+      "league_id": 53,
+      "league_name": "Ligue 1",
+      "tier": 1.06,
+      "rank": 11,
+      "gd_per_game": 0.18,
+      "rest_days": 3.0,
+      "season_xg_pg": 1.8,
+      "season_xga_pg": 1.53,
+      "all": {
+        "n": 8,
+        "w": 2,
+        "d": 1,
+        "l": 5,
+        "gf": 0.98,
+        "ga": 2.62,
+        "cs": 0.0,
+        "o25": 0.62,
+        "o15_team": 0.25,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L",
+          "L",
+          "L",
+          "D"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 1.13,
+        "ga": 2.72,
+        "cs": 0.0,
+        "o25": 0.67,
+        "o15_team": 0.33,
+        "btts": 0.83,
+        "form_str": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L",
+          "D"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 1.21,
+        "ga": 1.78,
+        "cs": 0.0,
+        "o25": 0.83,
+        "o15_team": 0.5,
+        "btts": 0.67,
+        "form_str": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "L",
+          "L"
+        ]
+      },
+      "unbeaten_streak": 1,
+      "win_streak": 0,
+      "winless_streak": 4,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Lens 1-1 Toulouse (Ligue 1)",
+        "Lens 1-2 Marseille (Ligue 1)",
+        "Lens 1-9 Como (Champions League)",
+        "Lille 1-0 Lens (Ligue 1)",
+        "Lens 2-1 Paris FC (Ligue 1)"
+      ]
+    },
+    "insights": [
+      "Haven't kept a clean sheet in 15 matches"
+    ],
+    "oddspoll_facts": [
+      "RB Leipzig have 3W, 0D, 2L in five matches while Lens have 1W, 1D, 3L.",
+      "RB Leipzig have scored in their last 6 home matches.",
+      "RB Leipzig have scored 14 goals in their last 3 matches.",
+      "Lens haven't won a match in 4 attempts."
+    ],
+    "news": [],
+    "news_links": [],
+    "h2h": [
+      0,
+      0,
+      1
+    ],
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:28.312782+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": true,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "AH_HOME_-1.5",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -1.5,
+        "side": "home",
+        "win_prob": 59.8,
+        "half_win_prob": 0.0,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 40.2,
+        "strict_win_prob": 59.8,
+        "non_loss_prob": 59.8,
+        "cover_prob": 59.8
+      },
+      "rekomendasi_utama": "RB Leipzig Menang Telak (Handicap -1.5)",
+      "handicap_pick": "RB Leipzig -1.5 (Cover Win: 59.8% | Loss: 40.2%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 82.5%)",
+      "prediksi_skor": "3 - 1",
+      "skor_alternatif": [
+        "3 - 1",
+        "2 - 1",
+        "4 - 1"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (67.2%)",
+      "confidence": 59.8,
+      "narasi": "Jujurly, RB Leipzig lagi mode gacor parah dan difavoritkan banget buat ngamanin 3 poin di kandang sendiri (win probability 78%). Performa RB Leipzig terbilang stabil di angka 5W-0D-3L (form: WLWLW), dengan rata-rata 3.7 gol dan kebobolan 2.19 gol saat main di markas sendiri. Sebaliknya, Lens lagi kena mental / paceklik kemenangan dalam 4 laga terakhir (form: WLLLD) dan lini belakangnya rawan kebobolan 1.78 gol per laga tandang. Rekam jejak H2H mencatat RB Leipzig menang 0x, imbang 0x, dan Lens menang 1x. Buat urusan gol, proyeksi xG ada di angka 3.4 - 1.18 (peluang Over 2.5 tembus 82%), fix cocok buat pecinta laga banjir gol!",
+      "model_probs": {
+        "xg_home": 3.4,
+        "xg_away": 1.18,
+        "prob_home": 77.6,
+        "prob_draw": 13.0,
+        "prob_away": 9.4,
+        "prob_over15": 94.2,
+        "prob_over25": 82.5,
+        "prob_under25": 17.5,
+        "prob_over35": 65.1,
+        "prob_btts": 67.2,
+        "prob_home_over15": 84.4,
+        "prob_away_over15": 33.1,
+        "prob_home_hc15": 59.8,
+        "prob_away_hc15": 3.4,
+        "top_scores": [
+          "3 - 1",
+          "2 - 1",
+          "4 - 1"
+        ],
+        "fair_odds": {
+          "home": 1.29,
+          "draw": 7.7,
+          "away": 10.62,
+          "over25": 1.21,
+          "primary": 1.67
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=94.2%, O2.5=82.5%, U2.5=17.5%, O3.5=65.1%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home -1.50 | Score margin=+2 | Cover=59.8%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=AH_HOME_-1.5, TopScore=3 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=82.5% | TopScore=3 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=3.4-1.18 vs 1X2=77.6/9.4"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 59.8% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:28.312782+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [],
+        "away": []
+      }
+    }
+  },
+  {
+    "home": "Real Madrid",
+    "away": "PSV Eindhoven",
+    "matchId": "6106243",
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "8633",
+      "score": 301000,
+      "name": "Real Madrid",
+      "leagueId": 87,
+      "leagueName": "LaLiga"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "8640",
+      "score": 300205,
+      "name": "PSV Eindhoven",
+      "leagueId": 57,
+      "leagueName": "Eredivisie"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8640.png",
+    "homeMetrics": {
+      "name": "Real Madrid",
+      "league_id": 87,
+      "league_name": "LaLiga",
+      "tier": 1.13,
+      "rank": 2,
+      "gd_per_game": 1.69,
+      "rest_days": 3.0,
+      "season_xg_pg": 2.59,
+      "season_xga_pg": 0.99,
+      "all": {
+        "n": 8,
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "gf": 2.9,
+        "ga": 0.97,
+        "cs": 0.25,
+        "o25": 1.0,
+        "o15_team": 1.0,
+        "btts": 0.75,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 6,
+        "d": 0,
+        "l": 0,
+        "gf": 2.86,
+        "ga": 0.85,
+        "cs": 0.17,
+        "o25": 0.83,
+        "o15_team": 0.83,
+        "btts": 0.83,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 2.77,
+        "ga": 1.13,
+        "cs": 0.33,
+        "o25": 1.0,
+        "o15_team": 0.83,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 9,
+      "win_streak": 9,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Real Madrid 2-1 Celta Vigo (LaLiga)",
+        "Valencia 0-3 Real Madrid (LaLiga)",
+        "AEK Athens 2-3 Real Madrid (Champions League)",
+        "Racing Santander 0-3 Real Madrid (LaLiga)",
+        "Barcelona 1-2 Real Madrid (LaLiga)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "PSV Eindhoven",
+      "league_id": 57,
+      "league_name": "Eredivisie",
+      "tier": 0.99,
+      "rank": 1,
+      "gd_per_game": 2.15,
+      "rest_days": 3.2,
+      "season_xg_pg": 2.55,
+      "season_xga_pg": 1.26,
+      "all": {
+        "n": 8,
+        "w": 4,
+        "d": 1,
+        "l": 3,
+        "gf": 3.06,
+        "ga": 1.19,
+        "cs": 0.25,
+        "o25": 0.62,
+        "o15_team": 0.38,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "L",
+          "W",
+          "D",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 2.76,
+        "ga": 0.9,
+        "cs": 0.33,
+        "o25": 0.5,
+        "o15_team": 0.5,
+        "btts": 0.67,
+        "form_str": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "W",
+          "L"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 2.56,
+        "ga": 1.38,
+        "cs": 0.17,
+        "o25": 0.67,
+        "o15_team": 0.5,
+        "btts": 0.67,
+        "form_str": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 2,
+      "win_streak": 2,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "NEC Nijmegen 1-4 PSV Eindhoven (Eredivisie)",
+        "Cambuur 2-5 PSV Eindhoven (Eredivisie)",
+        "PSV Eindhoven 1-2 Club Brugge (Champions League)",
+        "PSV Eindhoven 7-0 Willem II (Eredivisie)",
+        "PSV Eindhoven 1-1 Feyenoord (Eredivisie)"
+      ]
+    },
+    "insights": [
+      "Haven't lost in 9 matches",
+      "Have won their last 9 matches"
+    ],
+    "oddspoll_facts": [
+      "Real Madrid have won their last 9 matches.",
+      "Real Madrid have scored in their last 12 matches and PSV Eindhoven have scored in their last 7 matches.",
+      "Real Madrid have scored 8 goals in their last 3 matches.",
+      "Real Madrid haven't drawn in their last 12 matches and PSV Eindhoven in their last 4."
+    ],
+    "news": [
+      "Courtois: 'Leader' Bellingham key to future success at Real Madrid"
+    ],
+    "news_links": [],
+    "h2h": null,
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:28.409145+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": true,
+        "has_rest_days": true,
+        "has_h2h": false,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "HOME_WIN",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": -0.5,
+        "side": "home",
+        "win_prob": 57.4,
+        "half_win_prob": 0.0,
+        "push_prob": 0.0,
+        "half_loss_prob": 0.0,
+        "loss_prob": 42.6,
+        "strict_win_prob": 57.4,
+        "non_loss_prob": 57.4,
+        "cover_prob": 57.4
+      },
+      "rekomendasi_utama": "Real Madrid Menang (Full Time 1 / AH -0.5)",
+      "handicap_pick": "Real Madrid -0.5 (Win: 57.4% | Loss: 42.6%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 78.0%)",
+      "prediksi_skor": "2 - 1",
+      "skor_alternatif": [
+        "2 - 1",
+        "3 - 1",
+        "1 - 1"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (73.9%)",
+      "confidence": 57.4,
+      "narasi": "Ini bakal jadi duel sengit yang bikin deg-degan! Peluang Real Madrid (57%) vs PSV Eindhoven (23%) sama-sama ketat dengan risiko imbang 20%. Real Madrid lagi on-fire dengan 9 kemenangan beruntun (form: WWWWW) plus produktivitas kandang rata-rata 2.86 gol per laga. Untuk tim tamu, PSV Eindhoven nyatetin 4W-1D-3L (form: DWLWW) dengan rata-rata cetak 2.56 gol dan kebobolan 1.38 gol pas tandang. Buat urusan gol, proyeksi xG ada di angka 2.56 - 1.6 (peluang Over 2.5 tembus 78%), fix cocok buat pecinta laga banjir gol! Info update skuad & berita terbaru: \"Courtois: 'Leader' Bellingham key to future success at Real Madrid\".",
+      "model_probs": {
+        "xg_home": 2.56,
+        "xg_away": 1.6,
+        "prob_home": 57.4,
+        "prob_draw": 19.6,
+        "prob_away": 23.0,
+        "prob_over15": 92.2,
+        "prob_over25": 78.0,
+        "prob_under25": 22.0,
+        "prob_over35": 59.0,
+        "prob_btts": 73.9,
+        "prob_home_over15": 72.0,
+        "prob_away_over15": 47.4,
+        "prob_home_hc15": 37.4,
+        "prob_away_hc15": 10.6,
+        "top_scores": [
+          "2 - 1",
+          "3 - 1",
+          "1 - 1"
+        ],
+        "fair_odds": {
+          "home": 1.74,
+          "draw": 5.1,
+          "away": 4.36,
+          "over25": 1.28,
+          "primary": 1.74
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=92.2%, O2.5=78.0%, U2.5=22.0%, O3.5=59.0%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line home -0.50 | Score margin=+1 | Cover=57.4%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=HOME_WIN, TopScore=2 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=78.0% | TopScore=2 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=2.56-1.6 vs 1X2=57.4/23.0"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 57.4% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:28.409145+00:00"
+          }
+        ],
+        "warnings": [],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [
+          "Ferland Mendy",
+          "Raúl Asencio",
+          "Rodrygo",
+          "Endrick"
+        ],
+        "away": [
+          "Adamo Nagalo",
+          "Jerdy Schouten",
+          "Mauro Júnior",
+          "Sami Ouaissa",
+          "Alassane Pléa"
+        ]
+      }
+    }
+  },
+  {
+    "home": "Slovan Bratislava",
+    "away": "Real Betis",
+    "matchId": "6106394",
+    "tournament": "Champions League",
+    "time": "03.00",
+    "homeInfo": {
+      "type": "team",
+      "id": "6019",
+      "score": 300011,
+      "name": "Slovan Bratislava",
+      "leagueId": 176,
+      "leagueName": "1. liga"
+    },
+    "awayInfo": {
+      "type": "team",
+      "id": "8603",
+      "score": 300165,
+      "name": "Real Betis",
+      "leagueId": 87,
+      "leagueName": "LaLiga"
+    },
+    "homeLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/6019.png",
+    "awayLogo": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
+    "homeMetrics": {
+      "name": "Slovan Bratislava",
+      "league_id": 176,
+      "league_name": "1. liga",
+      "tier": 0.86,
+      "rank": 2,
+      "gd_per_game": 1.2,
+      "rest_days": 3.2,
+      "season_xg_pg": null,
+      "season_xga_pg": null,
+      "all": {
+        "n": 8,
+        "w": 4,
+        "d": 2,
+        "l": 2,
+        "gf": 1.4,
+        "ga": 1.56,
+        "cs": 0.38,
+        "o25": 0.75,
+        "o15_team": 0.62,
+        "btts": 0.38,
+        "form_str": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W",
+          "L",
+          "D",
+          "W"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 0,
+        "d": 4,
+        "l": 2,
+        "gf": 1.57,
+        "ga": 2.22,
+        "cs": 0.0,
+        "o25": 0.83,
+        "o15_team": 0.5,
+        "btts": 0.83,
+        "form_str": [
+          "D",
+          "L",
+          "D",
+          "L",
+          "D",
+          "D"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 1.19,
+        "ga": 1.49,
+        "cs": 0.5,
+        "o25": 0.67,
+        "o15_team": 0.5,
+        "btts": 0.17,
+        "form_str": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      "unbeaten_streak": 2,
+      "win_streak": 1,
+      "winless_streak": 0,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Ružomberok 0-1 Slovan Bratislava (1. Liga)",
+        "Slovan Bratislava 2-2 Trenčín (1. Liga)",
+        "LASK 4-0 Slovan Bratislava (Champions League)",
+        "Zeleziarne Podbrezová 1-2 Slovan Bratislava (1. Liga)",
+        "Trenčín 0-2 Slovan Bratislava (1. Liga)"
+      ]
+    },
+    "awayMetrics": {
+      "name": "Real Betis",
+      "league_id": 87,
+      "league_name": "LaLiga",
+      "tier": 1.13,
+      "rank": 4,
+      "gd_per_game": 0.38,
+      "rest_days": 3.1,
+      "season_xg_pg": 1.59,
+      "season_xga_pg": 1.78,
+      "all": {
+        "n": 8,
+        "w": 4,
+        "d": 2,
+        "l": 2,
+        "gf": 1.59,
+        "ga": 1.24,
+        "cs": 0.38,
+        "o25": 0.5,
+        "o15_team": 0.5,
+        "btts": 0.62,
+        "form_str": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "L",
+          "W",
+          "W",
+          "D"
+        ]
+      },
+      "home": {
+        "n": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 2.2,
+        "ga": 1.65,
+        "cs": 0.33,
+        "o25": 0.67,
+        "o15_team": 0.67,
+        "btts": 0.67,
+        "form_str": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 6,
+        "w": 2,
+        "d": 3,
+        "l": 1,
+        "gf": 1.47,
+        "ga": 1.06,
+        "cs": 0.33,
+        "o25": 0.33,
+        "o15_team": 0.33,
+        "btts": 0.67,
+        "form_str": [
+          "D",
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ]
+      },
+      "unbeaten_streak": 3,
+      "win_streak": 0,
+      "winless_streak": 1,
+      "lose_streak": 0,
+      "recent_matches": [
+        "Sevilla 1-1 Real Betis (LaLiga)",
+        "Navalcarnero 2-3 Real Betis (Copa del Rey)",
+        "Elche 0-2 Real Betis (LaLiga)",
+        "Dortmund 2-1 Real Betis (Champions League)",
+        "Real Betis 2-1 Málaga (LaLiga)"
+      ]
+    },
+    "insights": [],
+    "oddspoll_facts": [
+      "Slovan Bratislava have 3W, 1D, 1L in five matches while Real Betis have 3W, 1D, 1L.",
+      "Real Betis have scored in their last 4 away matches.",
+      "Slovan Bratislava have scored 3 goals in their last 3 matches, while Real Betis have scored 6.",
+      "Slovan Bratislava have 3W, 1D, 1L in five matches while Real Betis have 3W, 1D, 1L."
+    ],
+    "news": [],
+    "news_links": [],
+    "h2h": null,
+    "metadata": {
+      "model_version": "pword-dc-poisson-v2.2-phase2-3",
+      "fetched_at": "2026-11-26T01:38:28.525570+00:00",
+      "kickoff_utc": "2026-11-24T20:00:00.000Z",
+      "sources": [
+        "fotmob",
+        "sports_skills"
+      ],
+      "sample_sizes": {
+        "home_all": 8,
+        "home_venue": 6,
+        "away_all": 8,
+        "away_venue": 6
+      },
+      "data_quality": {
+        "has_season_xg": false,
+        "has_rest_days": true,
+        "has_h2h": false,
+        "has_live_odds": false
+      }
+    },
+    "analysis": {
+      "market_type": "DNB_AWAY",
+      "goal_market": "OVER_2.5",
+      "handicap_detail": {
+        "line": 0.0,
+        "side": "away",
+        "win_prob": 51.6,
+        "half_win_prob": 0.0,
+        "push_prob": 23.7,
+        "half_loss_prob": 0.0,
+        "loss_prob": 24.7,
+        "strict_win_prob": 51.6,
+        "non_loss_prob": 75.3,
+        "cover_prob": 63.4
+      },
+      "rekomendasi_utama": "Real Betis Draw No Bet (DNB / AH 0.0)",
+      "handicap_pick": "Real Betis 0.0 (Win: 51.6% | Push: 23.7% | Loss: 24.7%)",
+      "analisis_gol": "Over 2.5 Total Gol (Probabilitas: 62.0%)",
+      "prediksi_skor": "1 - 1",
+      "skor_alternatif": [
+        "1 - 1",
+        "1 - 2",
+        "0 - 2"
+      ],
+      "btts": "Ya — Kedua Tim Cetak Gol (62.4%)",
+      "confidence": 63.4,
+      "narasi": "Plot twist nih bestie: walaupun main tandang, Real Betis justru lebih diunggulkan secara statistik (win prob 52% vs 25%). Performa Slovan Bratislava terbilang stabil di angka 4W-2D-2L (form: WWLDW), dengan rata-rata 1.57 gol dan kebobolan 2.22 gol saat main di markas sendiri. Untuk tim tamu, Real Betis nyatetin 4W-2D-2L (form: WLWWD) dengan rata-rata cetak 1.47 gol dan kebobolan 1.06 gol pas tandang. Proyeksi xG seimbang di 1.28 - 1.93 dengan skor paling potensial 1 - 1 (opsi lain: 1 - 2, 0 - 2).",
+      "model_probs": {
+        "xg_home": 1.28,
+        "xg_away": 1.93,
+        "prob_home": 24.7,
+        "prob_draw": 23.7,
+        "prob_away": 51.6,
+        "prob_over15": 83.6,
+        "prob_over25": 62.0,
+        "prob_under25": 38.0,
+        "prob_over35": 39.7,
+        "prob_btts": 62.4,
+        "prob_home_over15": 36.6,
+        "prob_away_over15": 57.2,
+        "prob_home_hc15": 10.5,
+        "prob_away_hc15": 29.9,
+        "top_scores": [
+          "1 - 1",
+          "1 - 2",
+          "0 - 2"
+        ],
+        "fair_odds": {
+          "home": 4.04,
+          "draw": 4.23,
+          "away": 1.94,
+          "over25": 1.61,
+          "primary": 1.58
+        }
+      },
+      "validation": {
+        "consistency_passed": true,
+        "checks": [
+          {
+            "name": "sum_1x2_100",
+            "passed": true,
+            "detail": "Total 1X2 = 100.0%"
+          },
+          {
+            "name": "totals_consistent",
+            "passed": true,
+            "detail": "O1.5=83.6%, O2.5=62.0%, U2.5=38.0%, O3.5=39.7%"
+          },
+          {
+            "name": "handicap_matches_margin",
+            "passed": true,
+            "detail": "Line away +0.00 | Score margin=+0 | Cover=63.4%"
+          },
+          {
+            "name": "score_aligns_pick",
+            "passed": true,
+            "detail": "Pick=DNB_AWAY, TopScore=1 - 1"
+          },
+          {
+            "name": "goal_market_matches_dist",
+            "passed": true,
+            "detail": "GoalMarket=OVER_2.5 | O2.5=62.0% | TopScore=1 - 1"
+          },
+          {
+            "name": "xg_matches_1x2",
+            "passed": true,
+            "detail": "xG=1.28-1.93 vs 1X2=24.7/51.6"
+          },
+          {
+            "name": "confidence_calibrated",
+            "passed": true,
+            "detail": "Calibrated confidence = 63.4% (sesuai probabilitas market)"
+          },
+          {
+            "name": "metadata_complete",
+            "passed": true,
+            "detail": "v=pword-dc-poisson-v2.2-phase2-3 @ 2026-11-26T01:38:28.525570+00:00"
+          }
+        ],
+        "warnings": [
+          "Top skor tunggal (1 - 1) <= 2 gol, namun agregat distribusi xG mendukung Over 2.5 (62.0%)."
+        ],
+        "passed_count": 8,
+        "total_checks": 8
+      },
+      "market_intel": {
+        "market_status": "UNAVAILABLE",
+        "provider": null,
+        "espn_league": null,
+        "moneyline": null,
+        "totals": null,
+        "spread": null,
+        "value_opportunities": [],
+        "best_value": null,
+        "clv_summary": null,
+        "note": "Odds publik live belum tersedia/sudah ditutup pada sumber ESPN/DraftKings untuk laga ini."
+      },
+      "unavailable_players": {
+        "home": [
+          "Alen Mustafić",
+          "Kevin Wimmer",
+          "Artur Gajdoš",
+          "Suleiman Camara"
+        ],
+        "away": [
+          "Dani Ceballos",
+          "José Antonio Morante"
+        ]
+      }
+    }
+  }
+]

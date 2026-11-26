@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F20056">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PWORD Analis">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <title>PWORD • Matchday Analyzer Mobile & FotMob Gen-Z Intelligence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pword: {
+              pink: '#F20056',
+              pinkDark: '#D1004A',
+              pinkSoft: '#FFF0F5',
+              ink: '#0A0D14'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap');
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F8FAFC;
+      color: #0A0D14;
+      min-height: 100vh;
+    }
+
+    /* Graphic style inspired by reference: diagonal magenta stripes & chamfered sport-tech corners */
+    .pword-stripes {
+      background-color: #F20056;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        #F20056,
+        #F20056 18px,
+        #D6004C 18px,
+        #D6004C 36px
+      );
+    }
+
+    .cut-corner-sm {
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    }
+
+    .cut-corner-md {
+      clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+    }
+
+    .cut-corner-tr {
+      clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%);
+    }
+
+    .tagline-u {
+      display: inline-block;
+      padding: 0 5px;
+      border-bottom: 2.5px solid currentColor;
+      font-style: italic;
+      line-height: 0.9;
+      margin: 0 1px;
+    }
+
+    @media (max-width: 640px) {
+      input[type="text"], textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    @media print {
+      body { background: #FFFFFF !important; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- TOP ACCENT STRIPE BAR -->
+  <div class="h-2 w-full pword-stripes no-print"></div>
+
+  <!-- MODERN STICKY NAVBAR -->
+  <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <!-- PWORD LOGO -->
+        <div class="cut-corner-sm bg-pword-ink px-3.5 py-2 flex items-center gap-2 shadow-sm select-none">
+          <svg width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4H26L32 10V20L24 26H12V32H4V4Z" fill="#F20056"/>
+            <path d="M12 11H21L23 13V17L21 19H12V11Z" fill="#0A0D14"/>
+            <circle cx="29" cy="29" r="3.5" fill="#FFFFFF"/>
+          </svg>
+          <span class="text-white font-black text-xl tracking-tighter leading-none">
+            P<span class="text-pword-pink">WORD</span>
+          </span>
+        </div>
+
+        <div class="hidden sm:block border-l border-slate-200 pl-4">
+          <div class="text-[10px] font-black tracking-widest uppercase text-pword-pink">
+            SEPAKBOLA B<span class="tagline-u">U</span>KAN MATEMATIKA
+          </div>
+          <p class="text-xs font-bold text-slate-600">Matchday Analyzer • FotMob + Gen-Z Intelligence</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnInstallPwa" class="cut-corner-sm px-3 py-1.5 bg-pword-pink hover:bg-pword-pinkDark text-white text-xs font-extrabold transition flex items-center gap-1.5 cursor-pointer">
+          <i class="fa-solid fa-mobile-screen-button"></i> Install di HP
+        </button>
+        <button id="btnNavCalibration" class="cut-corner-sm px-3.5 py-1.5 bg-pword-ink hover:bg-slate-800 text-white text-xs font-extrabold transition flex items-center gap-1.5 cursor-pointer">
+          <i class="fa-solid fa-chart-line text-pword-pink"></i> Dashboard Kalibrasi
+        </button>
+        <span id="serverStatusBadge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-bold">
+          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+          Menghubungkan Server...
+        </span>
+        <a href="https://www.fotmob.com/id" target="_blank" class="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition items-center gap-1.5">
+          <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-pword-pink"></i> fotmob.com/id
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APP CONTAINER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-7">
+
+    <!-- MODERN HERO BANNER USING REFERENCE COLOR & STYLE -->
+    <section class="relative overflow-hidden bg-white border border-slate-200 rounded-2xl shadow-sm cut-corner-tr no-print">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-8 p-6 sm:p-8 space-y-3">
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-pword-pinkSoft text-pword-pink text-[11px] font-extrabold uppercase tracking-wider">
+            <i class="fa-solid fa-bolt"></i> PWORD AI Matchday Engine v2.0
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-black text-pword-ink tracking-tight leading-tight">
+            Scan Screenshot Jadwal, Bongkar Peluang Gol & Kemenangan <span class="text-pword-pink">Berbasis Data FotMob</span>
+          </h1>
+          <p class="text-sm text-slate-600 leading-relaxed max-w-2xl">
+            Upload screenshot jadwal pertandingan apa saja — sistem otomatis membaca seluruh baris laga, mengambil rekam jejak kandang/tandang, H2H, berita terbaru, lalu menghitung probabilitas <strong>Dixon-Coles Poisson</strong> dengan narasi santai ala Gen Z.
+          </p>
+        </div>
+        <div class="lg:col-span-4 pword-stripes p-6 sm:p-8 flex flex-col justify-between text-white">
+          <div class="space-y-1">
+            <span class="text-[11px] font-black uppercase tracking-widest text-white/90">Quick Start</span>
+            <p class="text-sm font-bold text-white leading-snug">Mau langsung tes pakai 9 laga Champions League dari screenshot?</p>
+          </div>
+          <button id="btnLoadReference" class="mt-4 cut-corner-sm bg-pword-ink hover:bg-slate-900 text-white px-4 py-3 text-xs font-extrabold transition flex items-center justify-center gap-2 shadow-lg cursor-pointer">
+            <i class="fa-solid fa-wand-magic-sparkles text-pword-pink"></i>
+            Muat Contoh Referensi (9 Laga)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 1: INPUT CARD -->
+    <section class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-7 shadow-sm space-y-5 no-print">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-1">
+        <div class="flex items-center gap-2">
+          <button id="tabImageBtn" class="px-4 py-2.5 text-xs sm:text-sm font-extrabold border-b-2 border-pword-pink text-pword-pink flex items-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-camera"></i> Unggah / Paste Gambar Jadwal
+          </button>
+          <button id="tabManualBtn" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-pword-ink flex items-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-keyboard"></i> Input Teks Manual
+          </button>
+        </div>
+        <span class="text-[11px] font-bold text-slate-400">Mendukung Ctrl + V langsung</span>
+      </div>
+
+      <!-- TAB 1: IMAGE OCR -->
+      <div id="tabImageContent" class="space-y-4">
+        <div id="dropZone" class="border-2 border-dashed border-slate-300 hover:border-pword-pink bg-slate-50/80 hover:bg-pword-pinkSoft/40 transition-all rounded-2xl p-8 text-center cursor-pointer relative group">
+          <input type="file" id="imageInput" accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer w-full h-full">
+          <div class="space-y-2.5">
+            <div class="w-12 h-12 mx-auto cut-corner-sm bg-pword-ink text-pword-pink shadow-md flex items-center justify-center group-hover:scale-110 transition">
+              <i class="fa-solid fa-cloud-arrow-up text-xl"></i>
+            </div>
+            <p class="text-sm font-extrabold text-pword-ink">Ketuk untuk Pilih Screenshot / Foto Jadwal (atau Ctrl + V di PC)</p>
+            <p class="text-xs text-slate-500">Otomatis Optimasi Foto HP + Auto Upscale 3x + Pencocokan Klub Live FotMob</p>
+          </div>
+        </div>
+
+        <!-- OCR PROGRESS -->
+        <div id="ocrProgressBox" class="hidden p-4 rounded-xl bg-pword-pinkSoft border border-pink-200 space-y-2">
+          <div class="flex justify-between items-center text-xs font-extrabold text-pword-pink">
+            <span id="ocrStatusText" class="flex items-center gap-2">
+              <i class="fa-solid fa-spinner fa-spin"></i> Memindai gambar jadwal & mencocokkan nama klub di FotMob...
+            </span>
+            <span id="ocrPercent">Scanning...</span>
+          </div>
+          <div class="w-full bg-pink-200 h-1.5 rounded-full overflow-hidden">
+            <div id="ocrProgressBar" class="bg-pword-pink h-full w-2/3 animate-pulse"></div>
+          </div>
+        </div>
+
+        <!-- IMAGE PREVIEW -->
+        <div id="imagePreviewBox" class="hidden flex flex-col sm:flex-row sm:items-center gap-4 p-3.5 bg-slate-50 rounded-xl border border-slate-200">
+          <img id="imagePreview" src="" alt="Preview" class="h-20 w-28 object-cover rounded-lg border border-slate-300 bg-white">
+          <div class="flex-1 text-xs space-y-1">
+            <p id="imageFileName" class="font-extrabold text-pword-ink truncate max-w-md"></p>
+            <p id="imageFileInfo" class="text-slate-500"></p>
+            <details id="ocrRawDetails" class="hidden pt-1">
+              <summary class="text-[11px] font-bold text-pword-pink cursor-pointer">Lihat Teks Mentah Hasil OCR</summary>
+              <pre id="ocrRawText" class="mt-1.5 p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 whitespace-pre-wrap font-mono"></pre>
+            </details>
+          </div>
+          <button id="btnRemoveImage" class="self-start sm:self-center text-red-600 hover:bg-red-50 text-xs font-bold px-3 py-1.5 rounded-lg border border-red-200 cursor-pointer">
+            <i class="fa-solid fa-trash"></i> Hapus
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB 2: MANUAL -->
+      <div id="tabManualContent" class="hidden space-y-3">
+        <label class="block text-xs font-bold text-slate-700">
+          Tempel Daftar Pertandingan (1 baris = 1 laga, contoh: Arsenal 03.00 Dortmund atau Real Madrid vs PSV):
+        </label>
+        <textarea id="manualTextInput" rows="4" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-mono text-pword-ink focus:outline-none focus:border-pword-pink" placeholder="Arsenal 03.00 Dortmund&#10;Real Madrid 03.00 PSV Eindhoven&#10;Man City vs Napoli"></textarea>
+        <button id="btnParseManual" class="cut-corner-sm px-4 py-2 bg-pword-ink hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer">
+          <i class="fa-solid fa-check mr-1 text-pword-pink"></i> Terapkan ke Daftar
+        </button>
+      </div>
+
+      <!-- FIXTURES TABLE -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-extrabold text-pword-ink uppercase tracking-wider">Pertandingan Siap Dianalisa</span>
+            <span id="badgeCount" class="text-xs px-2.5 py-0.5 rounded-full bg-pword-pinkSoft text-pword-pink font-extrabold border border-pink-200">0 Laga</span>
+          </div>
+          <button id="btnAddRow" class="text-xs text-pword-pink hover:underline font-extrabold flex items-center gap-1 cursor-pointer">
+            <i class="fa-solid fa-plus-circle"></i> Tambah Laga
+          </button>
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-slate-100/90 text-slate-600 border-b border-slate-200">
+              <tr>
+                <th class="p-3 w-10 text-center font-bold">#</th>
+                <th class="p-3 font-bold">Tim Kandang (Home)</th>
+                <th class="p-3 w-28 text-center font-bold">Jam WIB</th>
+                <th class="p-3 font-bold">Tim Tandang (Away)</th>
+                <th class="p-3 w-14 text-center font-bold">Hapus</th>
+              </tr>
+            </thead>
+            <tbody id="fixturesTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ANALYZE CTA -->
+      <button id="btnRunAnalysis" class="w-full py-4 cut-corner-md bg-pword-pink hover:bg-pword-pinkDark text-white font-extrabold text-sm sm:text-base tracking-wide shadow-lg shadow-pink-500/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5 cursor-pointer">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Gaspol! Analisa Semua Pertandingan Sekarang</span>
+      </button>
+
+      <!-- ANALYSIS PROGRESS -->
+      <div id="analysisProgressBox" class="hidden p-4 rounded-xl bg-pword-ink text-white space-y-2.5">
+        <div class="flex justify-between items-center text-xs font-bold">
+          <span id="analysisStatusText" class="flex items-center gap-2">
+            <i class="fa-solid fa-circle-notch fa-spin text-pword-pink"></i> Mengambil data rekam jejak kandang/tandang & berita FotMob...
+          </span>
+          <span id="analysisPercentText" class="text-pword-pink">0%</span>
+        </div>
+        <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+          <div id="analysisProgressBar" class="bg-pword-pink h-full w-0 transition-all duration-300"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2: RESULTS DASHBOARD -->
+    <section id="resultsSection" class="hidden space-y-6">
+
+      <!-- RESULTS HEADER & EXPORTS -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-black text-pword-ink flex items-center gap-2">
+            <span class="w-2.5 h-6 bg-pword-pink inline-block rounded-xs"></span>
+            Hasil Analisa Matchday • Gen-Z Report
+          </h2>
+          <p class="text-xs text-slate-500 mt-0.5">Statistik kandang/tandang FotMob, H2H, Dixon-Coles Poisson xG & berita terkini</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <button id="btnPostMatchReport" class="cut-corner-sm px-3.5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm cursor-pointer">
+            <i class="fa-solid fa-clipboard-check"></i> Laporan Post-Match
+          </button>
+          <button id="btnExportHtml" class="cut-corner-sm px-3.5 py-2 bg-pword-pink hover:bg-pword-pinkDark text-white text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm cursor-pointer">
+            <i class="fa-solid fa-file-code"></i> Download Output HTML (Gen Z)
+          </button>
+          <button id="btnPreviewHtml" class="cut-corner-sm px-3.5 py-2 bg-pword-ink hover:bg-slate-800 text-white text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-eye text-pword-pink"></i> Preview HTML
+          </button>
+          <button id="btnCopyAll" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-pword-ink text-xs font-bold border border-slate-200 transition flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-copy text-pword-pink"></i> Salin WA (Gen Z)
+          </button>
+          <button id="btnDownloadJson" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-pword-ink text-xs font-bold border border-slate-200 transition flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-download text-slate-600"></i> JSON
+          </button>
+        </div>
+      </div>
+
+      <!-- KPI METRICS -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+          <span class="text-[11px] font-bold text-slate-500 uppercase">Total Laga</span>
+          <p id="kpiTotal" class="text-2xl font-black text-pword-ink mt-0.5">0</p>
+          <span class="text-[11px] text-emerald-600 font-bold">100% Data Live FotMob</span>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+          <span class="text-[11px] font-bold text-slate-500 uppercase">High Confidence</span>
+          <p id="kpiHighConf" class="text-2xl font-black text-pword-pink mt-0.5">0</p>
+          <span class="text-[11px] text-slate-500 font-medium">Prob. Pick &ge; 65%</span>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+          <span class="text-[11px] font-bold text-slate-500 uppercase">Potensi Over 2.5</span>
+          <p id="kpiOverGoals" class="text-2xl font-black text-pword-ink mt-0.5">0</p>
+          <span class="text-[11px] text-slate-500 font-medium">Laga banjir gol (&ge; 58%)</span>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+          <span class="text-[11px] font-bold text-slate-500 uppercase">Home Win Picks</span>
+          <p id="kpiHomeWin" class="text-2xl font-black text-emerald-600 mt-0.5">0</p>
+          <span class="text-[11px] text-slate-500 font-medium">Tuan rumah unggulan</span>
+        </div>
+      </div>
+
+      <!-- FILTER PILLS -->
+      <div class="flex flex-wrap items-center gap-2 text-xs font-bold no-print">
+        <button class="filter-btn active px-4 py-1.5 rounded-full bg-pword-ink text-white cursor-pointer" data-filter="all">Semua Laga</button>
+        <button class="filter-btn px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-pword-pink text-slate-700 cursor-pointer" data-filter="high">High Confidence (&ge;65%)</button>
+        <button class="filter-btn px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-pword-pink text-slate-700 cursor-pointer" data-filter="over">Over 2.5 Gol</button>
+        <button class="filter-btn px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-pword-pink text-slate-700 cursor-pointer" data-filter="under">Under 2.5 / Ketat</button>
+      </div>
+
+      <!-- MATCH CARDS -->
+      <div id="matchCardsGrid" class="grid grid-cols-1 gap-5"></div>
+    </section>
+
+    <!-- PHASE 4: CALIBRATION, SEGMENTATION & POST-MATCH LEARNING DASHBOARD -->
+    <section id="postMatchSection" class="hidden bg-white border-2 border-slate-200 rounded-2xl p-5 sm:p-7 shadow-sm space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4">
+        <div>
+          <h3 class="text-lg sm:text-xl font-black text-pword-ink flex items-center gap-2">
+            <i class="fa-solid fa-chart-line text-pword-pink"></i>
+            Dashboard Kalibrasi & Post-Match Learning (Phase 4)
+          </h3>
+          <p id="pmSampleNote" class="text-xs text-amber-700 font-semibold mt-1"></p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <button id="btnRefreshSettle" class="cut-corner-sm px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer flex items-center gap-1.5">
+            <i class="fa-solid fa-rotate"></i> Settle Skor Live
+          </button>
+          <a href="/api/export-ledger-csv" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-pword-ink border border-slate-200 flex items-center gap-1.5">
+            <i class="fa-solid fa-file-csv text-pword-pink"></i> Export CSV
+          </a>
+          <button onclick="document.getElementById('postMatchSection').classList.add('hidden')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 cursor-pointer">
+            Tutup
+          </button>
+        </div>
+      </div>
+
+      <!-- 50-MATCH GUARDRAIL & PERIODIC REVIEW PROGRESS -->
+      <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+          <span class="text-pword-ink flex items-center gap-2">
+            <i class="fa-solid fa-shield-halved text-pword-pink"></i>
+            Evaluasi Berkala & Guardrail Sampel (Target Minimal 50 Laga)
+          </span>
+          <span id="pmMilestoneLabel" class="font-mono text-pword-pink">0 / 50 (0%)</span>
+        </div>
+        <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden">
+          <div id="pmMilestoneBar" class="bg-pword-pink h-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <ul id="pmReviewInsights" class="text-xs text-slate-700 space-y-1 list-disc ml-4"></ul>
+      </div>
+
+      <!-- KPI GRID (MODEL ACCURACY SEPARATED FROM MARKET ROI) -->
+      <div id="pmMetricsGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3"></div>
+
+      <!-- CALIBRATION CURVE + ERROR BREAKDOWN -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-6 p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-black uppercase tracking-wider text-pword-ink">Calibration Curve (Reliability Plot)</h4>
+            <span class="text-[10px] font-bold text-slate-500">Garis putus = Ideal (y = x)</span>
+          </div>
+          <div id="pmCalibrationSvgWrap" class="w-full bg-white border border-slate-200 rounded-xl p-2"></div>
+          <div id="pmCalibrationBins" class="grid grid-cols-5 gap-1.5 text-center text-[10px]"></div>
+        </div>
+
+        <div class="lg:col-span-6 p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-4">
+          <div>
+            <h4 class="text-xs font-black uppercase tracking-wider text-pword-ink mb-2">Segmentasi Error Post-Match</h4>
+            <div id="pmErrorBreakdown" class="space-y-1.5 text-xs"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
+            <div>
+              <h5 class="text-[11px] font-extrabold text-slate-600 uppercase mb-1.5">Per Market Pick</h5>
+              <div id="pmSegMarket" class="space-y-1 text-[11px]"></div>
+            </div>
+            <div>
+              <h5 class="text-[11px] font-extrabold text-slate-600 uppercase mb-1.5">Per Kompetisi</h5>
+              <div id="pmSegComp" class="space-y-1 text-[11px]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEDGER TABLE -->
+      <div class="overflow-x-auto border border-slate-200 rounded-xl">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-600 border-b border-slate-200">
+            <tr>
+              <th class="p-2.5 font-bold">Pertandingan</th>
+              <th class="p-2.5 font-bold text-center">Prediksi</th>
+              <th class="p-2.5 font-bold text-center">Aktual</th>
+              <th class="p-2.5 font-bold">Market Pick</th>
+              <th class="p-2.5 font-bold text-center">Prob / Odds</th>
+              <th class="p-2.5 font-bold text-center">Settlement</th>
+              <th class="p-2.5 font-bold text-center">Gol</th>
+              <th class="p-2.5 font-bold">Kategori Error</th>
+            </tr>
+          </thead>
+          <tbody id="pmTableBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODERN BRAND FOOTER -->
+  <footer class="bg-pword-ink text-white mt-12 border-t-4 border-pword-pink no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-black text-lg tracking-tighter">P<span class="text-pword-pink">WORD</span></span>
+        <span class="text-xs text-slate-400">•</span>
+        <span class="text-xs font-black tracking-wider uppercase text-white">
+          SEPAKBOLA B<span class="tagline-u text-pword-pink">U</span>KAN MATEMATIKA
+        </span>
+      </div>
+      <p class="text-xs text-slate-400">Powered by FotMob Live Data, Dixon-Coles Poisson & Sports-Skills</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE INSTALL GUIDE MODAL -->
+  <div id="installGuideModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl w-full max-w-md p-6 space-y-4 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <span class="text-sm font-black text-pword-ink flex items-center gap-2">
+          <i class="fa-solid fa-mobile-screen-button text-pword-pink"></i> Install PWORD di HP (Android / iPhone)
+        </span>
+        <button id="btnCloseInstallModal" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 cursor-pointer">Tutup</button>
+      </div>
+      <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+          <p class="font-extrabold text-pword-ink"><i class="fa-brands fa-android text-emerald-600 mr-1"></i> Android (Chrome / Edge)</p>
+          <p>1. Ketuk menu titik tiga (⋮) di pojok kanan atas browser.<br>2. Pilih <strong>Tambahkan ke layar utama</strong> / <strong>Install app</strong>.<br>3. Konfirmasi <strong>Install</strong> — ikon PWORD akan muncul di layar utama HP.</p>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+          <p class="font-extrabold text-pword-ink"><i class="fa-brands fa-apple text-slate-900 mr-1"></i> iPhone / iPad (Safari)</p>
+          <p>1. Buka halaman ini di <strong>Safari</strong>.<br>2. Ketuk tombol <strong>Share</strong> (ikon kotak dengan panah ke atas) di bagian bawah.<br>3. Gulir ke bawah lalu pilih <strong>Add to Home Screen</strong> (Tambahkan ke Layar Utama) → <strong>Add</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HTML PREVIEW MODAL -->
+  <div id="htmlPreviewModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl w-full max-w-5xl h-[88vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <span class="text-sm font-extrabold text-pword-ink flex items-center gap-2">
+          <i class="fa-solid fa-file-code text-pword-pink"></i> Preview Output Analisa HTML (Gen Z Edition)
+        </span>
+        <div class="flex items-center gap-2">
+          <button id="btnModalDownloadHtml" class="cut-corner-sm px-3.5 py-1.5 bg-pword-pink text-white text-xs font-bold cursor-pointer">
+            <i class="fa-solid fa-download mr-1"></i> Download .HTML
+          </button>
+          <button id="btnCloseModal" class="px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold cursor-pointer">
+            Tutup
+          </button>
+        </div>
+      </div>
+      <iframe id="htmlPreviewFrame" class="w-full flex-1 border-0"></iframe>
+    </div>
+  </div>
+
+  <script>
+    let currentFixtures = [];
+    let analyzedResults = [];
+    let lastGeneratedHtml = '';
+
+    const REFERENCE_PRESETS = [
+      { home: "Bodø/Glimt", time: "00.45", away: "LASK" },
+      { home: "Galatasaray", time: "00.45", away: "Aston Villa" },
+      { home: "Arsenal", time: "03.00", away: "Borussia Dortmund" },
+      { home: "Como", time: "03.00", away: "AEK Athens" },
+      { home: "Feyenoord", time: "03.00", away: "FC Porto" },
+      { home: "Manchester City", time: "03.00", away: "Napoli" },
+      { home: "RB Leipzig", time: "03.00", away: "Lens" },
+      { home: "Real Madrid", time: "03.00", away: "PSV Eindhoven" },
+      { home: "Slovan Bratislava", time: "03.00", away: "Real Betis" }
+    ];
+
+    const tabImageBtn = document.getElementById('tabImageBtn');
+    const tabManualBtn = document.getElementById('tabManualBtn');
+    const tabImageContent = document.getElementById('tabImageContent');
+    const tabManualContent = document.getElementById('tabManualContent');
+    const dropZone = document.getElementById('dropZone');
+    const imageInput = document.getElementById('imageInput');
+    const ocrProgressBox = document.getElementById('ocrProgressBox');
+    const ocrStatusText = document.getElementById('ocrStatusText');
+    const ocrPercent = document.getElementById('ocrPercent');
+    const imagePreviewBox = document.getElementById('imagePreviewBox');
+    const imagePreview = document.getElementById('imagePreview');
+    const imageFileName = document.getElementById('imageFileName');
+    const imageFileInfo = document.getElementById('imageFileInfo');
+    const ocrRawDetails = document.getElementById('ocrRawDetails');
+    const ocrRawText = document.getElementById('ocrRawText');
+    const btnRemoveImage = document.getElementById('btnRemoveImage');
+    const manualTextInput = document.getElementById('manualTextInput');
+    const btnParseManual = document.getElementById('btnParseManual');
+    const fixturesTableBody = document.getElementById('fixturesTableBody');
+    const badgeCount = document.getElementById('badgeCount');
+    const btnAddRow = document.getElementById('btnAddRow');
+    const btnLoadReference = document.getElementById('btnLoadReference');
+    const btnRunAnalysis = document.getElementById('btnRunAnalysis');
+    const analysisProgressBox = document.getElementById('analysisProgressBox');
+    const analysisProgressBar = document.getElementById('analysisProgressBar');
+    const analysisStatusText = document.getElementById('analysisStatusText');
+    const analysisPercentText = document.getElementById('analysisPercentText');
+    const resultsSection = document.getElementById('resultsSection');
+    const matchCardsGrid = document.getElementById('matchCardsGrid');
+    const btnCopyAll = document.getElementById('btnCopyAll');
+    const btnDownloadJson = document.getElementById('btnDownloadJson');
+    const btnExportHtml = document.getElementById('btnExportHtml');
+    const btnPreviewHtml = document.getElementById('btnPreviewHtml');
+    const btnPostMatchReport = document.getElementById('btnPostMatchReport');
+    const btnNavCalibration = document.getElementById('btnNavCalibration');
+    const btnRefreshSettle = document.getElementById('btnRefreshSettle');
+    const postMatchSection = document.getElementById('postMatchSection');
+    const htmlPreviewModal = document.getElementById('htmlPreviewModal');
+    const htmlPreviewFrame = document.getElementById('htmlPreviewFrame');
+    const btnCloseModal = document.getElementById('btnCloseModal');
+    const btnModalDownloadHtml = document.getElementById('btnModalDownloadHtml');
+    const btnInstallPwa = document.getElementById('btnInstallPwa');
+    const installGuideModal = document.getElementById('installGuideModal');
+    const btnCloseInstallModal = document.getElementById('btnCloseInstallModal');
+    const serverStatusBadge = document.getElementById('serverStatusBadge');
+    let deferredInstallPrompt = null;
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    btnInstallPwa.addEventListener('click', async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice && choice.outcome === 'accepted') {
+          deferredInstallPrompt = null;
+          showNotification('Aplikasi PWORD berhasil diinstall di HP!', 'success');
+          return;
+        }
+      }
+      installGuideModal.classList.remove('hidden');
+    });
+
+    btnCloseInstallModal.addEventListener('click', () => installGuideModal.classList.add('hidden'));
+
+    async function wakeCloudServer() {
+      try {
+        const res = await fetch('/healthz', { cache: 'no-store' });
+        if (res.ok) {
+          serverStatusBadge.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold';
+          serverStatusBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Server Live & Siap';
+          return true;
+        }
+      } catch (e) {}
+      serverStatusBadge.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-bold';
+      serverStatusBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span> Menunggu Server Bangun...';
+      return false;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadFixtures(REFERENCE_PRESETS);
+      wakeCloudServer();
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      }
+    });
+
+    tabImageBtn.addEventListener('click', () => {
+      tabImageBtn.className = 'px-4 py-2.5 text-xs sm:text-sm font-extrabold border-b-2 border-pword-pink text-pword-pink flex items-center gap-2 cursor-pointer';
+      tabManualBtn.className = 'px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-pword-ink flex items-center gap-2 cursor-pointer';
+      tabImageContent.classList.remove('hidden');
+      tabManualContent.classList.add('hidden');
+    });
+
+    tabManualBtn.addEventListener('click', () => {
+      tabManualBtn.className = 'px-4 py-2.5 text-xs sm:text-sm font-extrabold border-b-2 border-pword-pink text-pword-pink flex items-center gap-2 cursor-pointer';
+      tabImageBtn.className = 'px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-pword-ink flex items-center gap-2 cursor-pointer';
+      tabManualContent.classList.remove('hidden');
+      tabImageContent.classList.add('hidden');
+    });
+
+    btnLoadReference.addEventListener('click', () => {
+      loadFixtures(REFERENCE_PRESETS);
+      showNotification('9 laga dari gambar referensi berhasil dimuat!', 'success');
+    });
+
+    function loadFixtures(fixtures) {
+      currentFixtures = JSON.parse(JSON.stringify(fixtures));
+      renderFixturesTable();
+    }
+
+    function renderFixturesTable() {
+      fixturesTableBody.innerHTML = '';
+      badgeCount.textContent = `${currentFixtures.length} Laga`;
+
+      if (currentFixtures.length === 0) {
+        fixturesTableBody.innerHTML = `
+          <tr>
+            <td colspan="5" class="p-6 text-center text-slate-400">
+              Belum ada pertandingan. Unggah gambar screenshot jadwal atau klik "Muat Contoh Referensi".
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      currentFixtures.forEach((f, idx) => {
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50 transition';
+        tr.innerHTML = `
+          <td class="p-2.5 text-center text-slate-400 font-mono font-bold">${idx + 1}</td>
+          <td class="p-2.5">
+            <input type="text" value="${escapeHtml(f.home)}" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5 text-pword-ink font-bold focus:border-pword-pink focus:bg-white focus:outline-none" onchange="updateFixture(${idx}, 'home', this.value)">
+          </td>
+          <td class="p-2.5 text-center">
+            <input type="text" value="${escapeHtml(f.time || '03.00')}" class="w-20 text-center bg-slate-50 border border-slate-200 rounded-lg px-2 py-1.5 text-slate-700 font-mono text-xs focus:border-pword-pink focus:bg-white focus:outline-none" onchange="updateFixture(${idx}, 'time', this.value)">
+          </td>
+          <td class="p-2.5">
+            <input type="text" value="${escapeHtml(f.away)}" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5 text-pword-ink font-bold focus:border-pword-pink focus:bg-white focus:outline-none" onchange="updateFixture(${idx}, 'away', this.value)">
+          </td>
+          <td class="p-2.5 text-center">
+            <button onclick="removeFixture(${idx})" class="text-slate-400 hover:text-red-600 transition p-1 cursor-pointer">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </td>
+        `;
+        fixturesTableBody.appendChild(tr);
+      });
+    }
+
+    window.updateFixture = function(idx, field, value) {
+      if (currentFixtures[idx]) currentFixtures[idx][field] = value.trim();
+    };
+
+    window.removeFixture = function(idx) {
+      currentFixtures.splice(idx, 1);
+      renderFixturesTable();
+    };
+
+    btnAddRow.addEventListener('click', () => {
+      currentFixtures.push({ home: "Tim Kandang", time: "03.00", away: "Tim Tandang" });
+      renderFixturesTable();
+    });
+
+    btnParseManual.addEventListener('click', () => {
+      const text = manualTextInput.value.trim();
+      if (!text) return;
+      const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
+      const parsed = [];
+      lines.forEach(line => {
+        const tm = line.match(/^(.*?)\s+(\d{1,2}[:.]\d{2})\s+(.*?)$/);
+        if (tm) {
+          parsed.push({ home: tm[1].trim(), time: tm[2].replace(':', '.').trim(), away: tm[3].trim() });
+        } else if (line.toLowerCase().includes(' vs ')) {
+          const parts = line.split(/ vs /i);
+          parsed.push({ home: parts[0].trim(), time: '03.00', away: parts[1].trim() });
+        } else if (line.includes(' - ')) {
+          const parts = line.split(' - ');
+          parsed.push({ home: parts[0].trim(), time: '03.00', away: parts[1].trim() });
+        }
+      });
+      if (parsed.length > 0) {
+        loadFixtures(parsed);
+        showNotification(`${parsed.length} laga berhasil dimuat dari teks manual!`, 'success');
+      } else {
+        showNotification('Format belum terbaca. Contoh: Arsenal 03.00 Dortmund', 'error');
+      }
+    });
+
+    imageInput.addEventListener('change', (e) => {
+      if (e.target.files[0]) handleImageFile(e.target.files[0]);
+    });
+
+    dropZone.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      dropZone.classList.add('border-pword-pink', 'bg-pink-50/40');
+    });
+
+    dropZone.addEventListener('dragleave', () => {
+      dropZone.classList.remove('border-pword-pink', 'bg-pink-50/40');
+    });
+
+    dropZone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropZone.classList.remove('border-pword-pink', 'bg-pink-50/40');
+      const file = e.dataTransfer.files[0];
+      if (file && file.type.startsWith('image/')) handleImageFile(file);
+    });
+
+    window.addEventListener('paste', (e) => {
+      for (let item of e.clipboardData.items) {
+        if (item.type.startsWith('image/')) {
+          handleImageFile(item.getAsFile());
+          break;
+        }
+      }
+    });
+
+    btnRemoveImage.addEventListener('click', () => {
+      imageInput.value = '';
+      imagePreviewBox.classList.add('hidden');
+    });
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function optimizeImageToBase64(file) {
+      // Keep crisp small screenshots untouched; downscale large phone camera photos (>1400px or >900KB)
+      const imgUrl = URL.createObjectURL(file);
+      try {
+        const img = await new Promise((resolve, reject) => {
+          const i = new Image();
+          i.onload = () => resolve(i);
+          i.onerror = reject;
+          i.src = imgUrl;
+        });
+        const maxWidth = 1400;
+        if (img.width <= maxWidth && file.size <= 900 * 1024) {
+          return await fileToBase64(file);
+        }
+        const scale = Math.min(1, maxWidth / img.width);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        return canvas.toDataURL('image/jpeg', 0.92);
+      } finally {
+        URL.revokeObjectURL(imgUrl);
+      }
+    }
+
+    async function handleImageFile(file) {
+      imagePreview.src = URL.createObjectURL(file);
+      imageFileName.textContent = file.name || 'Pasted Image';
+      imageFileInfo.textContent = `${(file.size / 1024).toFixed(1)} KB • ${file.type}`;
+      imagePreviewBox.classList.remove('hidden');
+      ocrRawDetails.classList.add('hidden');
+
+      ocrProgressBox.classList.remove('hidden');
+      ocrPercent.textContent = 'Scanning...';
+      ocrStatusText.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Mengoptimasi gambar HP & memindai semua laga ke FotMob...';
+
+      try {
+        const b64 = await optimizeImageToBase64(file);
+        const resp = await fetch('/api/ocr-image', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ image_base64: b64 })
+        });
+        if (resp.status === 502 || resp.status === 503) {
+          throw new Error('Server cloud sedang bangun (cold start ~30-60 detik). Tunggu sebentar lalu coba lagi.');
+        }
+        const data = await resp.json();
+        if (!resp.ok || data.error) throw new Error(data.error || 'Server OCR error');
+        wakeCloudServer();
+
+        if (data.raw_text) {
+          ocrRawText.textContent = data.raw_text;
+          ocrRawDetails.classList.remove('hidden');
+        }
+
+        if (data.fixtures && data.fixtures.length > 0) {
+          loadFixtures(data.fixtures);
+          showNotification(`Mantap! ${data.fixtures.length} pertandingan berhasil diekstrak dari gambar!`, 'success');
+        } else {
+          showNotification('Tidak ditemukan baris pertandingan dari gambar ini. Cek teks mentah atau input manual.', 'warning');
+        }
+      } catch (err) {
+        console.error(err);
+        showNotification('Gagal memindai gambar: ' + err.message, 'error');
+      } finally {
+        ocrProgressBox.classList.add('hidden');
+      }
+    }
+
+    btnRunAnalysis.addEventListener('click', async () => {
+      const validFixtures = currentFixtures.filter(f => (f.home || '').trim() && (f.away || '').trim());
+      if (validFixtures.length === 0) {
+        showNotification('Tambahkan minimal 1 pertandingan dulu ya!', 'error');
+        return;
+      }
+
+      analysisProgressBox.classList.remove('hidden');
+      analysisProgressBar.style.width = '5%';
+      analysisPercentText.textContent = '5%';
+      analysisStatusText.innerHTML = `<i class="fa-solid fa-circle-notch fa-spin text-pword-pink"></i> Menyiapkan analisa ${validFixtures.length} pertandingan (mode anti-timeout mobile)...`;
+
+      btnRunAnalysis.disabled = true;
+      btnRunAnalysis.classList.add('opacity-60', 'cursor-not-allowed');
+
+      const results = [];
+      try {
+        for (let i = 0; i < validFixtures.length; i++) {
+          const f = validFixtures[i];
+          const pct = Math.round(((i) / validFixtures.length) * 90) + 5;
+          analysisProgressBar.style.width = `${pct}%`;
+          analysisPercentText.textContent = `${pct}%`;
+          analysisStatusText.innerHTML = `<i class="fa-solid fa-circle-notch fa-spin text-pword-pink"></i> Analisa (${i + 1}/${validFixtures.length}): ${escapeHtml(f.home)} vs ${escapeHtml(f.away)}...`;
+
+          try {
+            const response = await fetch('/api/analyze-single', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(f)
+            });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const item = await response.json();
+            if (item && !item.error) {
+              results.push(item);
+            } else {
+              throw new Error(item?.error || 'Data kosong');
+            }
+          } catch (singleErr) {
+            results.push({
+              home: f.home,
+              away: f.away,
+              time: f.time || '03.00',
+              tournament: 'Matchday',
+              metadata: { model_version: 'fallback', sources: [] },
+              analysis: {
+                rekomendasi_utama: `Data sementara belum lengkap (${f.home} vs ${f.away})`,
+                handicap_pick: '-',
+                analisis_gol: 'Perlu verifikasi ulang',
+                prediksi_skor: '-',
+                btts: '-',
+                confidence: 50,
+                narasi: `Gagal mengambil sebagian data FotMob: ${singleErr.message}`,
+                model_probs: { prob_home: 34, prob_draw: 32, prob_away: 34, prob_over25: 50, prob_under25: 50, xg_home: 1.2, xg_away: 1.1 },
+                validation: { consistency_passed: false, passed_count: 0, total_checks: 8, warnings: [singleErr.message], checks: [] }
+              }
+            });
+          }
+        }
+
+        analyzedResults = results;
+        wakeCloudServer();
+
+        analysisProgressBar.style.width = '100%';
+        analysisPercentText.textContent = '100%';
+        analysisStatusText.innerHTML = `<i class="fa-solid fa-check text-emerald-400"></i> Selesai! ${analyzedResults.length} analisa siap dibaca.`;
+
+        setTimeout(() => {
+          analysisProgressBox.classList.add('hidden');
+          renderResults(analyzedResults);
+          resultsSection.classList.remove('hidden');
+          resultsSection.scrollIntoView({ behavior: 'smooth' });
+        }, 300);
+      } catch (err) {
+        showNotification('Gagal analisa: ' + err.message, 'error');
+        analysisProgressBox.classList.add('hidden');
+      } finally {
+        btnRunAnalysis.disabled = false;
+        btnRunAnalysis.classList.remove('opacity-60', 'cursor-not-allowed');
+      }
+    });
+
+    function renderResults(results) {
+      const total = results.length;
+      let highConf = 0, overGoals = 0, homeWin = 0;
+
+      results.forEach(r => {
+        const ana = r.analysis || {};
+        const probs = ana.model_probs || {};
+        if ((ana.confidence || 0) >= 65) highConf++;
+        if ((probs.prob_over25 || 0) >= 58) overGoals++;
+        if ((probs.prob_home || 0) >= 50) homeWin++;
+      });
+
+      document.getElementById('kpiTotal').textContent = total;
+      document.getElementById('kpiHighConf').textContent = highConf;
+      document.getElementById('kpiOverGoals').textContent = overGoals;
+      document.getElementById('kpiHomeWin').textContent = homeWin;
+
+      renderMatchCards(results);
+    }
+
+    function renderMatchCards(items) {
+      matchCardsGrid.innerHTML = '';
+      if (!items.length) {
+        matchCardsGrid.innerHTML = '<div class="p-8 text-center text-slate-500 bg-white rounded-2xl border border-slate-200">Tidak ada laga sesuai filter.</div>';
+        return;
+      }
+
+      items.forEach((item, index) => {
+        const ana = item.analysis || {};
+        const probs = ana.model_probs || {};
+        const hm = item.homeMetrics || {};
+        const am = item.awayMetrics || {};
+        const pw = probs.prob_home || 40;
+        const pd = probs.prob_draw || 25;
+        const pl = probs.prob_away || 35;
+        const conf = ana.confidence || 80;
+
+        const hForm = (hm.all?.form_str || []).slice(-5).map(c =>
+          `<span class="px-1.5 py-0.5 rounded text-[10px] font-black text-white ${c==='W'?'bg-emerald-500':c==='D'?'bg-slate-400':'bg-red-500'}">${c}</span>`
+        ).join('');
+
+        const aForm = (am.all?.form_str || []).slice(-5).map(c =>
+          `<span class="px-1.5 py-0.5 rounded text-[10px] font-black text-white ${c==='W'?'bg-emerald-500':c==='D'?'bg-slate-400':'bg-red-500'}">${c}</span>`
+        ).join('');
+
+        const h2hBadge = (item.h2h && item.h2h.length === 3)
+          ? `<span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">H2H: ${item.h2h[0]}W - ${item.h2h[1]}D - ${item.h2h[2]}W</span>`
+          : '';
+
+        const newsHtml = (item.news && item.news.length)
+          ? `<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 flex items-start gap-2">
+               <i class="fa-regular fa-newspaper text-pword-pink mt-0.5"></i>
+               <div><span class="font-extrabold text-pword-ink">Berita Terkini:</span> "${escapeHtml(item.news[0])}"</div>
+             </div>`
+          : '';
+
+        const val = ana.validation || {};
+        const meta = item.metadata || {};
+        const valOk = val.consistency_passed !== false;
+        const valLabel = `${val.passed_count ?? 8}/${val.total_checks ?? 8}`;
+        const valBadge = valOk
+          ? `<span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-extrabold">✓ Konsisten ${valLabel}</span>`
+          : `<span class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 text-[11px] font-extrabold">⚠ Review ${valLabel}</span>`;
+
+        const warnHtml = (val.warnings && val.warnings.length)
+          ? `<div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-1">
+               <span class="font-extrabold"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Catatan Validasi Konsistensi:</span>
+               <ul class="list-disc ml-4">${val.warnings.map(w => `<li>${escapeHtml(w)}</li>`).join('')}</ul>
+             </div>`
+          : '';
+
+        const checksHtml = (val.checks && val.checks.length)
+          ? `<details class="text-[11px] text-slate-600">
+               <summary class="cursor-pointer font-bold text-slate-500 hover:text-pword-pink">Audit Konsistensi (${valLabel}) • ${escapeHtml(meta.model_version || 'v2.2')} • Sumber: ${escapeHtml((meta.sources || ['fotmob']).join(', '))}</summary>
+               <div class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                 ${val.checks.map(c => `<div class="px-2.5 py-1.5 rounded bg-slate-50 border border-slate-200 flex items-center justify-between gap-2"><span>${c.passed ? '✅' : '⚠️'} <strong>${escapeHtml(c.name)}</strong></span><span class="font-mono text-[10px] text-slate-500 truncate">${escapeHtml(c.detail)}</span></div>`).join('')}
+               </div>
+             </details>`
+          : '';
+
+        // Phase 2 & 3 Strip: Rest days, Season xG, and Live Market Intelligence
+        const hRest = hm.rest_days != null ? `${hm.rest_days} hari` : 'N/A';
+        const aRest = am.rest_days != null ? `${am.rest_days} hari` : 'N/A';
+        const hXgS = hm.season_xg_pg != null ? `${hm.season_xg_pg} / ${hm.season_xga_pg}` : 'N/A';
+        const aXgS = am.season_xg_pg != null ? `${am.season_xg_pg} / ${am.season_xga_pg}` : 'N/A';
+
+        const mkt = ana.market_intel || {};
+        let marketHtml = '';
+        if (mkt.market_status === 'AVAILABLE' && mkt.best_value) {
+          const bv = mkt.best_value;
+          const ml = mkt.moneyline;
+          const oddsTxt = ml ? `1X2: ${ml.decimal.home} / ${ml.decimal.draw} / ${ml.decimal.away} (Vig ${ml.vig_pct}%)` : '';
+          const valueBadge = bv.is_value
+            ? `<span class="px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-black">VALUE BET (+${bv.edge_pct}% Edge)</span>`
+            : `<span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700 text-[10px] font-bold">Edge ${bv.edge_pct >= 0 ? '+' : ''}${bv.edge_pct}%</span>`;
+          const clvTxt = bv.clv_shift_pct != null ? ` • CLV Shift: ${bv.clv_shift_pct >= 0 ? '+' : ''}${bv.clv_shift_pct}%` : '';
+          marketHtml = `
+            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200 text-xs space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-extrabold text-emerald-900"><i class="fa-solid fa-chart-area mr-1"></i> Market Intelligence (${escapeHtml(mkt.provider || 'ESPN')})</span>
+                ${valueBadge}
+              </div>
+              <p class="text-slate-700 font-medium">
+                Best Value: <strong>${escapeHtml(bv.market)}</strong> @ <strong>${bv.book_decimal}</strong> (Model ${bv.model_prob_pct}% vs Market Fair ${bv.market_fair_pct}% | EV: ${bv.ev_pct >= 0 ? '+' : ''}${bv.ev_pct}%${bv.half_kelly_pct ? ` | Half-Kelly: ${bv.half_kelly_pct}%` : ''}${clvTxt})
+              </p>
+              ${oddsTxt ? `<p class="text-[11px] font-mono text-slate-500">${escapeHtml(oddsTxt)}</p>` : ''}
+            </div>
+          `;
+        } else {
+          marketHtml = `
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] text-slate-500 flex flex-wrap justify-between gap-2">
+              <span><strong>Rest Days:</strong> ${escapeHtml(item.home)} ${hRest} vs ${escapeHtml(item.away)} ${aRest}</span>
+              <span><strong>Season xG/xGA:</strong> ${hXgS} vs ${aXgS}</span>
+              <span><strong>Live Odds:</strong> Belum tersedia/tutup</span>
+            </div>
+          `;
+        }
+
+        const card = document.createElement('article');
+        card.className = 'bg-white border border-slate-200 hover:border-pword-pink/60 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-5 cut-corner-tr';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="cut-corner-sm px-3 py-1 bg-pword-ink text-white text-[11px] font-extrabold">
+                #${index + 1} • ${escapeHtml(item.tournament || 'Matchday')}
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-mono font-bold">
+                ${escapeHtml(item.time || '03.00')} WIB
+              </span>
+              ${valBadge}
+            </div>
+            <div class="flex items-center gap-2">
+              ${h2hBadge}
+              <span class="px-3 py-1 rounded-full ${conf >= 65 ? 'bg-pword-pinkSoft text-pword-pink border border-pink-200' : 'bg-slate-100 text-slate-700'} text-xs font-extrabold">
+                Prob. Pick ${conf}%
+              </span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-7 items-center gap-4">
+            <div class="md:col-span-3 flex items-center md:justify-end gap-3">
+              <div class="text-left md:text-right">
+                <h3 class="text-lg font-black text-pword-ink leading-tight">${escapeHtml(item.home)}</h3>
+                <p class="text-[11px] text-slate-500 font-semibold">Home GF/GA: ${hm.home?.gf ?? '-'} / ${hm.home?.ga ?? '-'}</p>
+                <div class="flex gap-1 mt-1 md:justify-end">${hForm}</div>
+              </div>
+              <img src="${item.homeLogo || ''}" class="w-12 h-12 object-contain bg-slate-50 rounded-xl p-1 border border-slate-200" onerror="this.style.display='none'">
+            </div>
+
+            <div class="md:col-span-1 flex flex-col items-center justify-center py-2.5 px-3 bg-pword-ink text-white cut-corner-sm shadow-sm">
+              <span class="text-[9px] font-extrabold text-pword-pink tracking-widest uppercase">Skor Top</span>
+              <span class="text-xl font-black font-mono my-0.5">${escapeHtml(ana.prediksi_skor || '1 - 1')}</span>
+              <span class="text-[10px] text-slate-300 font-mono">xG ${probs.xg_home ?? 1.2}-${probs.xg_away ?? 1.0}</span>
+            </div>
+
+            <div class="md:col-span-3 flex items-center justify-start gap-3">
+              <img src="${item.awayLogo || ''}" class="w-12 h-12 object-contain bg-slate-50 rounded-xl p-1 border border-slate-200" onerror="this.style.display='none'">
+              <div>
+                <h3 class="text-lg font-black text-pword-ink leading-tight">${escapeHtml(item.away)}</h3>
+                <p class="text-[11px] text-slate-500 font-semibold">Away GF/GA: ${am.away?.gf ?? '-'} / ${am.away?.ga ?? '-'}</p>
+                <div class="flex gap-1 mt-1">${aForm}</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROBABILITY DISTRIBUTION BAR -->
+          <div class="space-y-1.5">
+            <div class="flex justify-between text-[11px] font-extrabold text-slate-600">
+              <span>${escapeHtml(item.home)} (${pw}%)</span>
+              <span>Seri (${pd}%)</span>
+              <span>${escapeHtml(item.away)} (${pl}%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-slate-200">
+              <div class="bg-pword-pink h-full" style="width: ${pw}%"></div>
+              <div class="bg-slate-400 h-full" style="width: ${pd}%"></div>
+              <div class="bg-pword-ink h-full" style="width: ${pl}%"></div>
+            </div>
+          </div>
+
+          <!-- PICKS GRID -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="bg-pword-pinkSoft border border-pink-200 rounded-xl p-3.5 space-y-1">
+              <span class="text-[10px] font-extrabold text-pword-pink uppercase tracking-wider">Rekomendasi Utama</span>
+              <p class="text-sm font-black text-pword-ink">${escapeHtml(ana.rekomendasi_utama)}</p>
+              <p class="text-[11px] text-slate-600 font-medium">${escapeHtml(ana.handicap_pick)}</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1">
+              <span class="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider">Pasar Gol (Over/Under)</span>
+              <p class="text-sm font-extrabold text-pword-ink">${escapeHtml(ana.analisis_gol)}</p>
+              <p class="text-[11px] text-slate-500">Over 2.5 Prob: ${probs.prob_over25 ?? 50}%</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1">
+              <span class="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider">BTTS & Fair Odds</span>
+              <p class="text-sm font-extrabold text-pword-ink">${escapeHtml(ana.btts)}</p>
+              <p class="text-[11px] text-slate-500 font-mono">Odds 1/X/2: ${probs.fair_odds?.home ?? '-'} / ${probs.fair_odds?.draw ?? '-'} / ${probs.fair_odds?.away ?? '-'}</p>
+            </div>
+          </div>
+
+          <!-- GEN Z NARRATIVE -->
+          <div class="bg-slate-50/70 border-l-4 border-pword-pink rounded-r-xl p-4 space-y-1">
+            <span class="text-[10px] font-extrabold text-pword-pink uppercase tracking-widest">
+              <i class="fa-solid fa-fire-flame-curved mr-1"></i> Analisa Gen Z • Data Asli FotMob
+            </span>
+            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">
+              ${escapeHtml(ana.narasi)}
+            </p>
+          </div>
+
+          ${marketHtml}
+          ${warnHtml}
+          ${newsHtml}
+          ${checksHtml}
+        `;
+        matchCardsGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-pword-pink text-slate-700 cursor-pointer';
+        });
+        btn.className = 'filter-btn active px-4 py-1.5 rounded-full bg-pword-ink text-white cursor-pointer';
+        const f = btn.dataset.filter;
+        let list = analyzedResults;
+        if (f === 'high') list = analyzedResults.filter(r => (r.analysis?.confidence || 0) >= 65);
+        if (f === 'over') list = analyzedResults.filter(r => (r.analysis?.model_probs?.prob_over25 || 0) >= 58);
+        if (f === 'under') list = analyzedResults.filter(r => (r.analysis?.model_probs?.prob_under25 || 0) >= 54);
+        renderMatchCards(list);
+      });
+    });
+
+    async function fetchGeneratedHtml() {
+      const resp = await fetch('/api/export-html', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ results: analyzedResults, title: 'PWORD Matchday Intel — Gen Z Edition' })
+      });
+      if (!resp.ok) throw new Error('Gagal generate HTML');
+      return await resp.text();
+    }
+
+    function downloadTextFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    async function openCalibrationDashboard(refreshLive = false) {
+      const url = refreshLive ? '/api/calibration-dashboard?refresh=1' : '/api/calibration-dashboard';
+      const resp = await fetch(url);
+      const report = await resp.json();
+      if (!resp.ok || report.error) throw new Error(report.error || 'Gagal memuat dashboard kalibrasi');
+      renderPostMatchReport(report);
+      postMatchSection.classList.remove('hidden');
+      postMatchSection.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    btnNavCalibration.addEventListener('click', async () => {
+      try {
+        await openCalibrationDashboard(false);
+      } catch (e) {
+        showNotification(e.message, 'error');
+      }
+    });
+
+    btnRefreshSettle.addEventListener('click', async () => {
+      try {
+        btnRefreshSettle.disabled = true;
+        btnRefreshSettle.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Settling...';
+        await openCalibrationDashboard(true);
+        showNotification('Skor aktual & kalibrasi berhasil diperbarui!', 'success');
+      } catch (e) {
+        showNotification(e.message, 'error');
+      } finally {
+        btnRefreshSettle.disabled = false;
+        btnRefreshSettle.innerHTML = '<i class="fa-solid fa-rotate"></i> Settle Skor Live';
+      }
+    });
+
+    btnPostMatchReport.addEventListener('click', async () => {
+      try {
+        btnPostMatchReport.disabled = true;
+        btnPostMatchReport.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Cek Skor Aktual...';
+        const matchIds = analyzedResults.map(r => r.matchId).filter(Boolean);
+        const resp = await fetch('/api/post-match-report', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ match_ids: matchIds.length ? matchIds : null })
+        });
+        const report = await resp.json();
+        if (!resp.ok || report.error) throw new Error(report.error || 'Gagal membuat laporan post-match');
+        renderPostMatchReport(report);
+        postMatchSection.classList.remove('hidden');
+        postMatchSection.scrollIntoView({ behavior: 'smooth' });
+      } catch (e) {
+        showNotification(e.message, 'error');
+      } finally {
+        btnPostMatchReport.disabled = false;
+        btnPostMatchReport.innerHTML = '<i class="fa-solid fa-clipboard-check"></i> Laporan Post-Match';
+      }
+    });
+
+    function renderCalibrationSvg(outcomeBins, pickBins) {
+      const w = 360, h = 210, padL = 34, padR = 14, padT = 14, padB = 28;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const sx = pct => padL + (pct / 100) * pw;
+      const sy = pct => padT + (1 - pct / 100) * ph;
+
+      const oxPts = (outcomeBins || []).filter(b => b.count > 0 && b.avg_pred != null);
+      const pkPts = (pickBins || []).filter(b => b.count > 0 && b.avg_pred != null);
+
+      const oxPath = oxPts.map((b, i) => `${i === 0 ? 'M' : 'L'} ${sx(b.avg_pred).toFixed(1)} ${sy(b.empirical).toFixed(1)}`).join(' ');
+
+      const gridLines = [0, 25, 50, 75, 100].map(v => `
+        <line x1="${padL}" y1="${sy(v)}" x2="${w - padR}" y2="${sy(v)}" stroke="#E2E8F0" stroke-width="1"/>
+        <text x="${padL - 5}" y="${sy(v) + 3}" text-anchor="end" font-size="9" fill="#64748B">${v}%</text>
+        <text x="${sx(v)}" y="${h - 8}" text-anchor="middle" font-size="9" fill="#64748B">${v}%</text>
+      `).join('');
+
+      const oxCircles = oxPts.map(b => `
+        <circle cx="${sx(b.avg_pred)}" cy="${sy(b.empirical)}" r="4" fill="#0A0D14" stroke="#FFFFFF" stroke-width="1.5">
+          <title>1X2 Bin ${b.bin}: Pred ${b.avg_pred}% vs Aktual ${b.empirical}% (n=${b.count})</title>
+        </circle>
+      `).join('');
+
+      const pkCircles = pkPts.map(b => `
+        <circle cx="${sx(b.avg_pred)}" cy="${sy(b.empirical)}" r="5" fill="#F20056" stroke="#FFFFFF" stroke-width="1.5">
+          <title>Pick Bin ${b.bin}: Pred ${b.avg_pred}% vs Aktual ${b.empirical}% (n=${b.count})</title>
+        </circle>
+      `).join('');
+
+      return `
+        <svg viewBox="0 0 ${w} ${h}" class="w-full h-auto">
+          ${gridLines}
+          <line x1="${sx(0)}" y1="${sy(0)}" x2="${sx(100)}" y2="${sy(100)}" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4"/>
+          ${oxPath ? `<path d="${oxPath}" fill="none" stroke="#0A0D14" stroke-width="2"/>` : ''}
+          ${oxCircles}
+          ${pkCircles}
+          <circle cx="${padL + 8}" cy="${padT + 8}" r="3.5" fill="#0A0D14"/>
+          <text x="${padL + 16}" y="${padT + 11}" font-size="9" font-weight="700" fill="#0A0D14">1X2 Outcomes</text>
+          <circle cx="${padL + 95}" cy="${padT + 8}" r="4" fill="#F20056"/>
+          <text x="${padL + 104}" y="${padT + 11}" font-size="9" font-weight="700" fill="#F20056">Primary Picks</text>
+        </svg>
+      `;
+    }
+
+    function renderPostMatchReport(report) {
+      const s = report.summary || {};
+      const cal = report.calibration || {};
+      const seg = report.segmentation || {};
+      const lr = report.learning_review || {};
+      const records = report.records || [];
+
+      document.getElementById('pmSampleNote').textContent = s.sample_note || '';
+      document.getElementById('pmMilestoneLabel').textContent = `${lr.settled_count ?? 0} / 50 (${lr.progress_to_50_pct ?? 0}%)`;
+      document.getElementById('pmMilestoneBar').style.width = `${lr.progress_to_50_pct ?? 0}%`;
+      document.getElementById('pmReviewInsights').innerHTML = (lr.insights || []).map(t => `<li>${escapeHtml(t)}</li>`).join('');
+
+      const metrics = [
+        { label: 'Selesai / Total', val: `${s.total_settled ?? 0} / ${s.total_stored ?? 0}` },
+        { label: 'Akurasi Pick', val: s.pick_accuracy != null ? `${s.pick_accuracy}%` : '-' },
+        { label: 'Akurasi Gol', val: s.goal_accuracy != null ? `${s.goal_accuracy}%` : '-' },
+        { label: 'Skor Tepat', val: s.exact_score_accuracy != null ? `${s.exact_score_hits}/${s.total_settled} (${s.exact_score_accuracy}%)` : '-' },
+        { label: 'GD MAE', val: s.gd_mae != null ? s.gd_mae : '-' },
+        { label: 'Brier / LogLoss', val: s.brier_score != null ? `${s.brier_score} / ${s.log_loss}` : '-' },
+        { label: 'Market ROI (Terpisah)', val: s.market_roi_pct != null ? `${s.market_roi_pct >= 0 ? '+' : ''}${s.market_roi_pct}%` : 'No Book Odds' }
+      ];
+      document.getElementById('pmMetricsGrid').innerHTML = metrics.map(m => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <span class="text-[10px] font-bold text-slate-500 uppercase block">${escapeHtml(m.label)}</span>
+          <span class="text-sm font-black text-pword-ink">${escapeHtml(String(m.val))}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('pmCalibrationSvgWrap').innerHTML = renderCalibrationSvg(cal.outcome_1x2_bins, cal.pick_bins);
+      document.getElementById('pmCalibrationBins').innerHTML = (cal.pick_bins || []).map(b => `
+        <div class="p-1.5 rounded bg-white border border-slate-200">
+          <div class="font-extrabold text-pword-ink">${escapeHtml(b.bin)}</div>
+          <div class="text-slate-500">n=${b.count}</div>
+          <div class="font-mono font-bold text-pword-pink">${b.empirical != null ? `${b.empirical}%` : '-'}</div>
+        </div>
+      `).join('');
+
+      const eb = s.error_breakdown || {};
+      const totalSettled = Math.max(1, s.total_settled || 0);
+      const ebEntries = Object.entries(eb).sort((a, b) => b[1] - a[1]);
+      document.getElementById('pmErrorBreakdown').innerHTML = ebEntries.length
+        ? ebEntries.map(([k, cnt]) => {
+            const pct = Math.round((cnt / totalSettled) * 100);
+            return `
+              <div class="space-y-0.5">
+                <div class="flex justify-between font-mono text-[11px]">
+                  <span class="font-bold text-pword-ink">${escapeHtml(k)}</span>
+                  <span class="text-slate-600">${cnt} (${pct}%)</span>
+                </div>
+                <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                  <div class="bg-pword-pink h-full" style="width:${pct}%"></div>
+                </div>
+              </div>
+            `;
+          }).join('')
+        : '<p class="text-slate-400">Belum ada laga selesai.</p>';
+
+      document.getElementById('pmSegMarket').innerHTML = (seg.by_market || []).slice(0, 6).map(m => `
+        <div class="flex justify-between px-2 py-1 rounded bg-white border border-slate-200">
+          <span class="font-bold text-pword-ink truncate">${escapeHtml(m.market_type)}</span>
+          <span class="font-mono text-slate-600">${m.win_rate != null ? `${m.win_rate}%` : '-'} (${m.total})</span>
+        </div>
+      `).join('') || '<p class="text-slate-400">-</p>';
+
+      document.getElementById('pmSegComp').innerHTML = (seg.by_competition || []).slice(0, 6).map(c => `
+        <div class="flex justify-between px-2 py-1 rounded bg-white border border-slate-200">
+          <span class="font-bold text-pword-ink truncate">${escapeHtml(c.competition)}</span>
+          <span class="font-mono text-slate-600">${c.pick_accuracy != null ? `${c.pick_accuracy}%` : '-'} (${c.total})</span>
+        </div>
+      `).join('') || '<p class="text-slate-400">-</p>';
+
+      const tbody = document.getElementById('pmTableBody');
+      tbody.innerHTML = records.map(r => {
+        const actual = (r.actual_home_score != null) ? `${r.actual_home_score} - ${r.actual_away_score}` : 'Pending';
+        const stl = r.settlement || 'PENDING';
+        const stlCls = stl === 'WIN' ? 'bg-emerald-100 text-emerald-800'
+          : stl === 'HALF_WIN' ? 'bg-emerald-50 text-emerald-700'
+          : stl === 'PUSH' ? 'bg-slate-200 text-slate-700'
+          : stl === 'PENDING' ? 'bg-slate-100 text-slate-500'
+          : 'bg-red-100 text-red-700';
+        const probOdds = `${r.confidence ?? '-'}%${r.odds ? ` @ ${r.odds}` : ''}`;
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="p-2.5 font-bold text-pword-ink">${escapeHtml(r.home_team)} vs ${escapeHtml(r.away_team)}</td>
+            <td class="p-2.5 text-center font-mono">${escapeHtml(r.predicted_score)}</td>
+            <td class="p-2.5 text-center font-mono font-bold">${escapeHtml(actual)}</td>
+            <td class="p-2.5">${escapeHtml(r.market_pick)}</td>
+            <td class="p-2.5 text-center font-mono text-[11px]">${escapeHtml(probOdds)}</td>
+            <td class="p-2.5 text-center"><span class="px-2 py-0.5 rounded font-extrabold text-[10px] ${stlCls}">${escapeHtml(stl)}</span></td>
+            <td class="p-2.5 text-center font-bold">${escapeHtml(r.goal_settlement || '-')}</td>
+            <td class="p-2.5 font-mono text-[11px] text-slate-600">${escapeHtml(r.error_category || '-')}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    btnExportHtml.addEventListener('click', async () => {
+      if (!analyzedResults.length) return;
+      try {
+        lastGeneratedHtml = await fetchGeneratedHtml();
+        downloadTextFile(`PWORD_Analisa_GenZ_${new Date().toISOString().slice(0,10)}.html`, lastGeneratedHtml, 'text/html;charset=utf-8');
+        showNotification('File output HTML Gen Z berhasil didownload!', 'success');
+      } catch (e) {
+        showNotification(e.message, 'error');
+      }
+    });
+
+    btnPreviewHtml.addEventListener('click', async () => {
+      if (!analyzedResults.length) return;
+      try {
+        lastGeneratedHtml = await fetchGeneratedHtml();
+        htmlPreviewFrame.srcdoc = lastGeneratedHtml;
+        htmlPreviewModal.classList.remove('hidden');
+      } catch (e) {
+        showNotification(e.message, 'error');
+      }
+    });
+
+    btnCloseModal.addEventListener('click', () => htmlPreviewModal.classList.add('hidden'));
+    btnModalDownloadHtml.addEventListener('click', () => {
+      if (lastGeneratedHtml) {
+        downloadTextFile(`PWORD_Analisa_GenZ_${new Date().toISOString().slice(0,10)}.html`, lastGeneratedHtml, 'text/html;charset=utf-8');
+      }
+    });
+
+    btnCopyAll.addEventListener('click', () => {
+      if (!analyzedResults.length) return;
+      let txt = `🔥 *PWORD MATCHDAY ANALYZER (GEN Z EDITION)* 🔥\n_Sepakbola Bukan Matematika_\n====================================\n\n`;
+      analyzedResults.forEach((r, i) => {
+        const a = r.analysis || {};
+        txt += `*${i+1}. ${r.home} vs ${r.away}* (${r.time || '03.00'} WIB)\n`;
+        txt += `🎯 Pick: ${a.rekomendasi_utama}\n`;
+        txt += `⚽ Gol: ${a.analisis_gol}\n`;
+        txt += `🔮 Skor: ${a.prediksi_skor} | Keyakinan: ${a.confidence}%\n`;
+        txt += `💬 Kata PWORD: ${a.narasi}\n\n`;
+      });
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt)
+          .then(() => showNotification('Teks Gen Z disalin ke clipboard!', 'success'))
+          .catch(() => fallbackCopyText(txt));
+      } else {
+        fallbackCopyText(txt);
+      }
+    });
+
+    function fallbackCopyText(txt) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showNotification('Teks Gen Z disalin ke clipboard!', 'success');
+      } catch (e) {
+        showNotification('Gagal menyalin otomatis. Gunakan Preview HTML.', 'warning');
+      }
+      ta.remove();
+    }
+
+    btnDownloadJson.addEventListener('click', () => {
+      if (!analyzedResults.length) return;
+      downloadTextFile(`pword_analysis_${new Date().toISOString().slice(0,10)}.json`, JSON.stringify(analyzedResults, null, 2), 'application/json');
+    });
+
+    function showNotification(msg, type = 'info') {
+      const el = document.createElement('div');
+      const colors = {
+        success: 'bg-emerald-600 text-white',
+        error: 'bg-red-600 text-white',
+        warning: 'bg-amber-500 text-pword-ink',
+        info: 'bg-pword-ink text-white'
+      };
+      el.className = `fixed bottom-6 right-6 z-50 px-4 py-3 cut-corner-sm shadow-2xl text-xs font-extrabold flex items-center gap-2 ${colors[type] || colors.info}`;
+      el.innerHTML = `<i class="fa-solid fa-bolt"></i> <span>${escapeHtml(msg)}</span>`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 3500);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+    }
+  </script>
+</body>
+</html>

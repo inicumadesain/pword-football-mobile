@@ -1,0 +1,12 @@
+{
+  "name": "pword-football-analyzer",
+  "version": "2.0.0",
+  "description": "PWORD Matchday Analyzer - OCR & FotMob Gen-Z Football Intelligence",
+  "private": true,
+  "scripts": {
+    "ocr-test": "node _ocr_worker.js"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0"
+  }
+}

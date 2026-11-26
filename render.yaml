@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pword-football-mobile
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /healthz
+    envVars:
+      - key: LEDGER_DB_PATH
+        value: /tmp/predictions_ledger.db

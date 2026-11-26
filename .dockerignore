@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+*.db
+*.sqlite
+.git/
+.gitignore
+README_DEPLOY_MOBILE.md

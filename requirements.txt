@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+feedparser>=6.0
+requests>=2.32.3
+sports-skills>=0.41.1
+tzdata; sys_platform == 'win32'
